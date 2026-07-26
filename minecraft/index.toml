@@ -2116,6 +2116,11 @@ hash = "9f96f136c61af30a45a3c85588d8906ae8031b58316ae70d16930c01fd211ed6"
 metafile = true
 
 [[files]]
+file = "mods/effortless-building.pw.toml"
+hash = "7fa83521aef565e54fd2a7240a7c8ec500b570662d069ee8a948660310124a1f"
+metafile = true
+
+[[files]]
 file = "mods/enchanting-infuser.pw.toml"
 hash = "d59b35ab8c8501db71b5c394fbfa9a76d9652171226018af255c886e64e2747f"
 metafile = true
@@ -2538,6 +2543,11 @@ metafile = true
 [[files]]
 file = "mods/the-lost-cities.pw.toml"
 hash = "8d26ce56b4ca4a559af01d5ae4fb1a8189ac428de513ef03cc305df68c748cf8"
+metafile = true
+
+[[files]]
+file = "mods/trade-cycling.pw.toml"
+hash = "bf99b216919fd332491a35aaa417d364ad182e794833945b16823b75701523f8"
 metafile = true
 
 [[files]]
