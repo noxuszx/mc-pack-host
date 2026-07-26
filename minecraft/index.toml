@@ -1952,7 +1952,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-cobblestone.pw.toml"
-hash = "c39fa3f3d1d386b70e4656cdfc908a6203d70b49dd7bdcc01c762595a17846ac"
+hash = "7d89a6bba992c8f1a2d28f79411952c51b60d2f37ded6226e714552476639fd8"
 metafile = true
 
 [[files]]
@@ -2117,7 +2117,7 @@ metafile = true
 
 [[files]]
 file = "mods/effortless-building.pw.toml"
-hash = "7fa83521aef565e54fd2a7240a7c8ec500b570662d069ee8a948660310124a1f"
+hash = "2fe3ff82d4eee03412655d1c9c1c117c63a15187617c68f3139eaaceffa9a670"
 metafile = true
 
 [[files]]
@@ -2547,7 +2547,7 @@ metafile = true
 
 [[files]]
 file = "mods/trade-cycling.pw.toml"
-hash = "bf99b216919fd332491a35aaa417d364ad182e794833945b16823b75701523f8"
+hash = "1ce973c231d9d6a7e788f5a2eb0797a0f5b8beef318d70f97931309ff7ef9abe"
 metafile = true
 
 [[files]]

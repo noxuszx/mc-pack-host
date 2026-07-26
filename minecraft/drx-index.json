@@ -147,6 +147,14 @@
       "hash": "ab40a306a26ce834daae921a1e87768cd2538a4bfe27a4480f97af854084cc334e7416b1bd0b7583834a32a86951283f29fd4b1df7b98a967a6b26a3ec05e2cf"
     },
     {
+      "name": "AttributeFix",
+      "fileName": "attributefix-neoforge-1.21.1-21.1.3.jar",
+      "manifestPath": "mods/attributefix.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "7aae849f6d2a6cb1368227407ea5deb552e100ba"
+    },
+    {
       "name": "BadOptimizations",
       "fileName": "BadOptimizations-2.4.1-1.21.1.jar",
       "manifestPath": "mods/badoptimizations.pw.toml",
@@ -185,6 +193,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "04f3bb5b2f75e35e38e2dad1b3cf37ecef4f5221cb25a4eff884409dcd1ecf13b04352d4bd1214fc58c626228927abe822bd36848d992e2ab8c5de35d2e870d8"
+    },
+    {
+      "name": "Bookshelf",
+      "fileName": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+      "manifestPath": "mods/bookshelf-lib.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "78d4577a8e8fbb241216968475dd73f5b9e5efeb7da802b18a4e6c290e49af6cb4a5676e9855d0d8ff3613f967812e4bd363bbb9196c17c954d19454f84b2214"
     },
     {
       "name": "Bosses'Rise",
@@ -331,6 +347,14 @@
       "hash": "a184285bd2dc3181c7a0cc1a3af8501e5ce6caa566fec14d7f3d06555707fcbac855c3b8f56d71c6e6e223df377c7f05024093046899f4375d5c65580cc62972"
     },
     {
+      "name": "Create Cobblestone",
+      "fileName": "createcobblestone-1.4.12+neoforge-1.21.1-144.jar",
+      "manifestPath": "mods/create-cobblestone.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "8fd97028f89e6b2d626f3661ee9f03de6c0f3f293b3e08bbff2362800b5d04b0cab5a643b59a3128728cf331b6f3f85fbc50b5ae6089b530fbbb86cc51e2fa06"
+    },
+    {
       "name": "Create Deco",
       "fileName": "createdeco-2.1.3.jar",
       "manifestPath": "mods/create-deco.pw.toml",
@@ -361,6 +385,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "69c340c6ef729d41e3ecb71de5d7d8db53a32dd08780458bb8828a960cd54d5d53dc19ad2aa948a0e7328013fef49dc5276edb6641eec33a52fe5f6ba373c75c"
+    },
+    {
+      "name": "Create Encased",
+      "fileName": "Create Encased-1.21.1-1.9.0-ht1.jar",
+      "manifestPath": "mods/create-encased.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "35ce9262dfce270bf3e31d5e5d8cee37787f097c7037c4a0fd4e1949a9f977e257e11d2822caf74cb665e43104f565d7f33c8647512a59d0e8682b2789a9d918"
     },
     {
       "name": "Create: Enchantment Industry",
@@ -569,6 +601,22 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "9caba743b0a8e589da7107324ec67de2beb3d54dc7b62af4ce11d03782f34704bfbe81fe919ed543f51317aa6b959a8d36c582ee2b787d8815c5a15ff429c9e6"
+    },
+    {
+      "name": "Easy Shulker Boxes",
+      "fileName": "EasyShulkerBoxes-v21.1.3-1.21.1-NeoForge.jar",
+      "manifestPath": "mods/easy-shulker-boxes.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "64d88ec77897cc34b6decb8b02520b809d62c3c9156bdb07e818a1406a120313738b18defa6c59e6e5fb6c55343f5132793031d60662672aca3fbf65d5eb7e4a"
+    },
+    {
+      "name": "Effortless Building",
+      "fileName": "effortlessbuilding-4.1+1.21.1.jar",
+      "manifestPath": "mods/effortless-building.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "dd4460944e1928996e7342edfd7aadd130c1bb22c4f8c231bc75cf31c4b3e171c7a46a4ebb1df135a22ebd388eacac124eae1206c7c832b0f928833fcef8964a"
     },
     {
       "name": "Enchanting Infuser",
@@ -1035,6 +1083,14 @@
       "hash": "37358e19d8f251b7d435ea5198eded7b1361e90d5728e11fcb15aeb55786f4ee10fd8fecd14b11f34a99bd92aea01a9977c0dbc46ab6bb07af61a6c89455b6ff"
     },
     {
+      "name": "Prickle",
+      "fileName": "prickle-neoforge-1.21.1-21.1.11.jar",
+      "manifestPath": "mods/prickle.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "5174059ecf97340a0de5ef211b938de26c4eaa36"
+    },
+    {
       "name": "Puzzles Lib",
       "fileName": "PuzzlesLib-v21.1.52-1.21.1-NeoForge.jar",
       "manifestPath": "mods/puzzles-lib.pw.toml",
@@ -1241,6 +1297,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "f202f0cf97719fb1a16c84fa5952c6889e27e0f69d97c31afb7fa9ab7c4ada474a4ba81053d6784d660ae2e68a7e86a7cd0eec83d58e426a6e0f7e6da63d1a63"
+    },
+    {
+      "name": "Trade Cycling",
+      "fileName": "trade-cycling-neoforge-1.21.1-1.0.18.jar",
+      "manifestPath": "mods/trade-cycling.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "cd839b97ddcf48ac899c4ecef363f02668abbf18cf2d77823d346f3dacce09f24532636f8de712d8d5ed959cc0b26db23cb98f8837d141731e79c647bd953682"
     },
     {
       "name": "UnionLib",
