@@ -2377,7 +2377,7 @@ metafile = true
 
 [[files]]
 file = "mods/neo-origins.pw.toml"
-hash = "7b952595ee15ecd048fb123bf8879f1cab2dd8546f0b80c7ab6eb887d7076991"
+hash = "f405b11c94c202ad44a7e1de9858783c1304b7466e5d8d89df99e55dd85b5902"
 metafile = true
 
 [[files]]
