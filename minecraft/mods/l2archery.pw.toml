@@ -1,0 +1,13 @@
+name = "L2 Archery"
+filename = "l2archery-3.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6hD6YA2r/versions/dljtwwQ7/l2archery-3.0.4.jar"
+hash-format = "sha512"
+hash = "ed6f2336bb3f6ef606e07ff1885dc0e87352d167f0b57f23b88448c3ad53b7a417152b7d249188703b51f1018ce0f4d7c4c282c83297d53497821c723deec886"
+
+[update]
+[update.modrinth]
+mod-id = "6hD6YA2r"
+version = "dljtwwQ7"

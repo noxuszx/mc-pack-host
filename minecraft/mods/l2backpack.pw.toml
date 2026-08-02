@@ -1,0 +1,13 @@
+name = "L2 Backpack"
+filename = "l2backpack-3.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1qkL7Png/versions/XaKBuDeF/l2backpack-3.1.5.jar"
+hash-format = "sha512"
+hash = "b8a60f760d1abe9253075aa1ccd38150de498bc09ab7c8d208881e2594666268cb3c6ced93f2bb822ad86daa014dbacea9e0f8344b8473c329619283c8ea30cb"
+
+[update]
+[update.modrinth]
+mod-id = "1qkL7Png"
+version = "XaKBuDeF"

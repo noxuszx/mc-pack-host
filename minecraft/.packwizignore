@@ -76,6 +76,7 @@ texturepacks/*.jar
 # Mod jar files are downloaded from Packwiz metadata, not committed/indexed
 mods/*.jar
 mods/*.disabled
+mods/.index/
 mods_disabled/
 
 # Bootstrap tool is local launcher/runtime state, not Packwiz source

@@ -1,6 +1,6 @@
 name = "Easy Diet"
 filename = "tharidia_easydiet-0.1.2-alpha.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/onIOlSGL/versions/W4IYzGso/tharidia_easydiet-0.1.2-alpha.jar"
