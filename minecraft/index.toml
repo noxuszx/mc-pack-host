@@ -1886,16 +1886,6 @@ hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
 metafile = true
 
 [[files]]
-file = "mods/carryon-aeronautics-compat.pw.toml"
-hash = "5dd4552f1e29c6db54ea43a7c56e298de7f8e467bd5a61a211f9c3362b5528b2"
-metafile = true
-
-[[files]]
-file = "mods/champions-unofficial.pw.toml"
-hash = "628be987e60028bc366b044a1f37eca3e12e58a9af234bf78bd59785ef9b4d41"
-metafile = true
-
-[[files]]
 file = "mods/chipped.pw.toml"
 hash = "24c6c3fe917ffbcef04e788dec3e003d0ed03433bc00f9cf4f23fe9b85636aa7"
 metafile = true
@@ -2118,11 +2108,6 @@ metafile = true
 [[files]]
 file = "mods/easy-anvils.pw.toml"
 hash = "9f511e824978b45d8d90244e921dafcbb9bc01d1e4aced66afac71740ffa5ff6"
-metafile = true
-
-[[files]]
-file = "mods/easy-diet.pw.toml"
-hash = "9b85d8876bef310a23c8fab9213f13bd3de55e151fda0d7d2834218d150593d4"
 metafile = true
 
 [[files]]

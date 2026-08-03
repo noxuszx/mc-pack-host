@@ -243,22 +243,6 @@
       "hash": "e097b11d6f14e0957bab6c0276b81542e786cb86b9c31d9f25975f8c9fb04a734188b8790683298bbc5c695dc3de7d6e947616a20ad26d4a728a3beb0bb78667"
     },
     {
-      "name": "Carry On + Create Aeronautics Compat",
-      "fileName": "CarryOnAeroCompat-1.21.1-1.1.1.jar",
-      "manifestPath": "mods/carryon-aeronautics-compat.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "93684af538863a276232a8bf2a30a54573334023cff9c0a8290a7ff504c222562c447429bc402e591069a26e6fa20e861e5b438d0ce503d5ecdf385067643ed3"
-    },
-    {
-      "name": "Champions-Unofficial",
-      "fileName": "champions-neoforge-1.21.1-2.1.10.3.jar",
-      "manifestPath": "mods/champions-unofficial.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "cec9315223c0ebbc3cce294e9159c49d53973e9e450a13674bd2776f2e2aa2be2455c8a1ec7222aafada7fdbb96a28288ff0aa1cb6579607d6e342d5499a4732"
-    },
-    {
       "name": "Chipped",
       "fileName": "chipped-neoforge-1.21.1-4.0.2.jar",
       "manifestPath": "mods/chipped.pw.toml",
@@ -617,14 +601,6 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "366eed1f4831e4044566833e07e5f6201ef1d178d0b30938b8a8a34bcac08c904c95ca0afe87bd55ea06b87cce85ee70c95d0cddd0ae053b1302d288252fe98f"
-    },
-    {
-      "name": "Easy Diet",
-      "fileName": "tharidia_easydiet-0.1.2-alpha.jar",
-      "manifestPath": "mods/easy-diet.pw.toml",
-      "side": "server",
-      "hashFormat": "sha512",
-      "hash": "9caba743b0a8e589da7107324ec67de2beb3d54dc7b62af4ce11d03782f34704bfbe81fe919ed543f51317aa6b959a8d36c582ee2b787d8815c5a15ff429c9e6"
     },
     {
       "name": "Easy Shulker Boxes",
