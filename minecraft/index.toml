@@ -1782,6 +1782,11 @@ hash = "6d41410afc14800f59efe4ed0d085cd32b1b2a47d17dfe47382d7ac44c8c3e99"
 metafile = true
 
 [[files]]
+file = "mods/apothic-compats.pw.toml"
+hash = "c9cf48b238b39c45a7c1cbdf8ef0e8f89176e88d27d9d807e71d778cc120e611"
+metafile = true
+
+[[files]]
 file = "mods/apothic-enchanting.pw.toml"
 hash = "87045cf0333e6728cfcfb2c026c794436097e573c607906d4a830134b41b6384"
 metafile = true
