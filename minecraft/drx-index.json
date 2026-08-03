@@ -1395,14 +1395,6 @@
       "hash": "8e8837d2ddf7d60d192597d0c53d0fe3cd10858bf1cd015b154bc87a05603c0b849acc966592671d927bdb421c83f3c95f80ce5ba63717825508ef1579437aac"
     },
     {
-      "name": "WITS (What Is This Structure?)",
-      "fileName": "wits-neoforge-1.3.1.jar",
-      "manifestPath": "mods/wits.pw.toml",
-      "side": "server",
-      "hashFormat": "sha512",
-      "hash": "8bf6da87a6fc62d74b77c78a2e261d078109fb9faf1da55efd89ab0e559d5b8d6fe12670e2622ba73e510c7d90f711005f5d48f88a8af21b211fd0e314117ba1"
-    },
-    {
       "name": "William Wythers' Overhauled Overworld",
       "fileName": "wwoo-neoforge-2.6.7.jar",
       "manifestPath": "mods/wwoo.pw.toml",

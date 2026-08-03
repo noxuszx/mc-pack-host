@@ -2606,11 +2606,6 @@ hash = "baba208274c2694de645628138244a4316942cfbf9cf67b8c8dd656013fcbc54"
 metafile = true
 
 [[files]]
-file = "mods/wits.pw.toml"
-hash = "31ebe9b810c064135028d6dc4c15ef0d609b712bc47ba7e58b86fc9f875888af"
-metafile = true
-
-[[files]]
 file = "mods/wwoo.pw.toml"
 hash = "68b74b23a76eaf8a5ed82524b581a69caed0a0139176f01c437c9b3fb0dc094e"
 metafile = true
