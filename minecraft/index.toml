@@ -921,10 +921,6 @@ file = "config/citadel-common.toml"
 hash = "6cade6912a3873af0b297eb2da7ffa4bf5bac23f5ccfe9511aea9f5755745758"
 
 [[files]]
-file = "config/compatdelight-common.toml"
-hash = "93ef3a77cce1db8aa071d88fca1f216436f9c2398d54c586fe44f09e1c72996d"
-
-[[files]]
 file = "config/cookingforblockheads-common.toml"
 hash = "d676304d60b0e1a95f88ca65c1a2ce968a3051d0df2b572d964b9836ad379494"
 
@@ -1913,11 +1909,6 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
-metafile = true
-
-[[files]]
-file = "mods/compat-delight.pw.toml"
-hash = "c2fa573c0956c12092a57877b9198290fb15ba1c8cf89a6e7268a69a85ff4bd3"
 metafile = true
 
 [[files]]
