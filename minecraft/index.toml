@@ -1882,7 +1882,7 @@ metafile = true
 
 [[files]]
 file = "mods/carry-on.pw.toml"
-hash = "c5e47d922e39c1556dc2e8c94bfe852cf16de14f65b99eb3e054e41745dddad0"
+hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
 metafile = true
 
 [[files]]
@@ -2326,6 +2326,11 @@ hash = "17b766d7e75af106e4717f00aad03438ed4cd6592904b8981ebccb056fd8ebf9"
 metafile = true
 
 [[files]]
+file = "mods/l2hostility.pw.toml"
+hash = "723cadc13c6b4f45211a48e26f550edbba335e217fffe91a65de4ad5107ffb07"
+metafile = true
+
+[[files]]
 file = "mods/l2library.pw.toml"
 hash = "084c968377b79038daf8ce77bee9d86c3be4b2895ccab6f4a50915743d1533e9"
 metafile = true
@@ -2428,6 +2433,11 @@ metafile = true
 [[files]]
 file = "mods/offlineskins.pw.toml"
 hash = "83b8806d9acb52c296c26fc8c20d0db9b9d0ecef1ffe2dd845a815c0705f1ddf"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
 metafile = true
 
 [[files]]

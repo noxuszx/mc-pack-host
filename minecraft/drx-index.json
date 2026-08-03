@@ -11,6 +11,14 @@
   },
   "mods": [
     {
+      "name": "AE2 JEI Integration",
+      "fileName": "ae2jeiintegration-1.2.1.jar",
+      "manifestPath": "mods/ae2-jei-integration.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "e99898b3e9c32bf6ac757e7ad50247746622cdfc"
+    },
+    {
       "name": "Applied Energistics 2",
       "fileName": "appliedenergistics2-19.2.17.jar",
       "manifestPath": "mods/ae2.pw.toml",
@@ -60,19 +68,19 @@
     },
     {
       "name": "Apothic Attributes",
-      "fileName": "ApothicAttributes-1.21.1-2.9.1.jar",
+      "fileName": "ApothicAttributes-1.21.1-2.10.1.jar",
       "manifestPath": "mods/apothic-attributes.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
-      "hash": "e8e40e2f5c7f400b31050e08cae444b9133808208d1455fa9cf864677953232922688d2587d9c7b4cd538197d50457d50711890634900ebf3310b94076ef7993"
+      "hash": "ecfa2c6b9eca3793977a29d57961a0f552cfc1995ee5d7c6e6dcca888d4c427c4d940c484ebd13c6d2db7c7341d4da0d212e6897ec1f26f0e5c093ce508d4858"
     },
     {
       "name": "Apothic-Enchanting",
-      "fileName": "ApothicEnchanting-1.21.1-1.5.3.jar",
+      "fileName": "ApothicEnchanting-1.21.1-1.6.0.jar",
       "manifestPath": "mods/apothic-enchanting.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
-      "hash": "e7d4f17d816657319b7c27d511e2cad5ed80b0588dd9ed57b204f41aeca6399030e42fde38640a7d285d2b18dc4f602009caa9ac3aad803c8515d0bd8fd29d29"
+      "hash": "33dfdc186a9afd7bf410e146eac650103fceb570273752fcaf08cbd9b914db36f022a4689b54ddc2c131adf916d19190e5e626e40483cfd0f8cae0c8c2bc167b"
     },
     {
       "name": "Aquaculture Delight",
@@ -187,6 +195,14 @@
       "hash": "abc6c5e531492bcc9368b3c79034a19203b9fa871c7ec82380d47c776a087debce6f8e0f7af86993a1a125668a7eb2831af70a097ff2b90e01a0db83eccd111a"
     },
     {
+      "name": "Better Ping Display [Forge/NeoForge]",
+      "fileName": "BetterPingDisplay-1.21.1-1.1.jar",
+      "manifestPath": "mods/better-ping-display.pw.toml",
+      "side": "client",
+      "hashFormat": "sha512",
+      "hash": "301362230f1e66a6725eb20fae106435f2d9561df631a54091956b052f9a2111a230b238dbeb0ae58a5bfa261be43474ab40315e50eebeeacef5a592e2c3bfbb"
+    },
+    {
       "name": "Better Than Mending",
       "fileName": "BetterThanMending-2.2.0.jar",
       "manifestPath": "mods/better-than-mending.pw.toml",
@@ -220,11 +236,11 @@
     },
     {
       "name": "Carry On",
-      "fileName": "carryon-neoforge-1.21.1-2.2.4.4.jar",
+      "fileName": "carryon-neoforge-1.21.1-2.2.6.13.jar",
       "manifestPath": "mods/carry-on.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
-      "hash": "8b78ddc55ce6e28d4457dadb5aca4cd32e16d2db3c395276993e67c6acc108ced55e3e3d9a01aa5bf1da0d4fccab6183ba62acc1421054c0b2ecae9bd03cabf6"
+      "hash": "e097b11d6f14e0957bab6c0276b81542e786cb86b9c31d9f25975f8c9fb04a734188b8790683298bbc5c695dc3de7d6e947616a20ad26d4a728a3beb0bb78667"
     },
     {
       "name": "Carry On + Create Aeronautics Compat",
@@ -289,6 +305,14 @@
       "side": "both",
       "hashFormat": "sha1",
       "hash": "e977d86eec39d49295df4e2c4265d6710ae065e8"
+    },
+    {
+      "name": "Controlling",
+      "fileName": "Controlling-neoforge-1.21.1-19.0.5.jar",
+      "manifestPath": "mods/controlling.pw.toml",
+      "side": "client",
+      "hashFormat": "sha512",
+      "hash": "bd01b2a38a869ea38e5f2a8fcd601e67ea9b132b9883c6ae752bc35dff6e94f6d47b965e31c1ee5c2f6a1221653549680da779fcb5319d199aec261d221d179e"
     },
     {
       "name": "Cooking for Blockheads",
@@ -598,7 +622,7 @@
       "name": "Easy Diet",
       "fileName": "tharidia_easydiet-0.1.2-alpha.jar",
       "manifestPath": "mods/easy-diet.pw.toml",
-      "side": "both",
+      "side": "server",
       "hashFormat": "sha512",
       "hash": "9caba743b0a8e589da7107324ec67de2beb3d54dc7b62af4ce11d03782f34704bfbe81fe919ed543f51317aa6b959a8d36c582ee2b787d8815c5a15ff429c9e6"
     },
@@ -673,6 +697,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "da5a4236427df8010d75992201c8723ac84a8fa71efa55670551d333cac94a90ae8e8c536da63ae07a67f4d00dc2774ae4151030f41d26886e508f4a037c8694"
+    },
+    {
+      "name": "FastBoot",
+      "fileName": "fastboot-1.21.x-v1.3neo.jar",
+      "manifestPath": "mods/fastboot.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "1c9101baf7e4b111fc55e0b5a8687e67be2f626c"
     },
     {
       "name": "FastFurnace",
@@ -780,11 +812,11 @@
     },
     {
       "name": "IceAndFire Community Edition",
-      "fileName": "iceandfire-2.0-beta.17.jar",
+      "fileName": "iceandfire-2.0.jar",
       "manifestPath": "mods/iceandfire-ce.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
-      "hash": "8354eed1d1c307ab47e0482e95f77431fd39957cf7f5a4219a4c42bb329ce0a41edd28fe694e59da9ce515418c2aca1c0d5e1bdb6a08a12f1b7bfe1aedfeb53c"
+      "hash": "5545eeb0d999bbc1de32085d0f14ebcdc2908b4d9025191ebea485c134488ef812f74fa0c65e79917d0d436b522f85f7d17e0d83e0f704406dfc524d34c51860"
     },
     {
       "name": " Integrated Dungeons and Structures",
@@ -915,6 +947,30 @@
       "hash": "fa8f15d6ada670cf26ad9e2b9a3cea6ba34064017f9b421089357e206016be3e1491694f2d6140b41866d447249f8744b94eeab44abaa61f248fa255bfa7cd72"
     },
     {
+      "name": "L2 Archery",
+      "fileName": "l2archery-3.0.4.jar",
+      "manifestPath": "mods/l2archery.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "ed6f2336bb3f6ef606e07ff1885dc0e87352d167f0b57f23b88448c3ad53b7a417152b7d249188703b51f1018ce0f4d7c4c282c83297d53497821c723deec886"
+    },
+    {
+      "name": "L2 Backpack",
+      "fileName": "l2backpack-3.1.5.jar",
+      "manifestPath": "mods/l2backpack.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "b8a60f760d1abe9253075aa1ccd38150de498bc09ab7c8d208881e2594666268cb3c6ced93f2bb822ad86daa014dbacea9e0f8344b8473c329619283c8ea30cb"
+    },
+    {
+      "name": "L2 Hostility",
+      "fileName": "l2hostility-3.0.18.jar",
+      "manifestPath": "mods/l2hostility.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "d97219b0bfcaeb9da754afe5bd0c05852f46c6d240b4660631e929fdcb532ad1a7de56404c80519e0202b367d32ba242074fd2a3d8040942f7accb03dcf2203f"
+    },
+    {
       "name": "L2 Library",
       "fileName": "l2library-3.0.8.jar",
       "manifestPath": "mods/l2library.pw.toml",
@@ -1003,6 +1059,14 @@
       "hash": "5913e7e8ebbffb72323514aa5bedce19056884416d0a33b38af1761ee74cfa600996cde9bd7d709ee2158476faa2e735b2e6ea6107296d471d2c5b7b35d9da6c"
     },
     {
+      "name": "MmmMmmMmmMmm",
+      "fileName": "dummmmmmy-neoforge-1.21-2.1.0.jar",
+      "manifestPath": "mods/mmmmmmmmmmmm.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "c29956bc87851cdfda7990fd43b024b5a2c7491964a654e701ec58277dcc62935865fe980ffc6730698208d5a84552c747a458572cdfaa729972f5ee00ea4513"
+    },
+    {
       "name": "ModernFix",
       "fileName": "modernfix-neoforge-5.27.14+mc1.21.1.jar",
       "manifestPath": "mods/modernfix.pw.toml",
@@ -1012,11 +1076,11 @@
     },
     {
       "name": "Moonlight Lib",
-      "fileName": "moonlight-neoforge-1.21.1-3.0.20.jar",
+      "fileName": "moonlight-neoforge-1.21.1-3.3.0.jar",
       "manifestPath": "mods/moonlight.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
-      "hash": "bf887683af91f1c47c890c415e5d3b20327ca03a43a71c629afbbbb0c82f1bb281693bc99b322cc8bcc156e077e3168ce65cfd9cf0a526388b727d355037ce77"
+      "hash": "a48a80b9304f9a1d7998fac7b9f06c0fae66984b8073482cd731982f89d59bb66c9f4da9bd37cb33165a2ff15a90141892d4d43973959ed9f19e274538933825"
     },
     {
       "name": "More Culling",
@@ -1028,11 +1092,11 @@
     },
     {
       "name": "Neo Origins",
-      "fileName": "neoorigins-2.2.9+1.21.1.jar",
+      "fileName": "neoorigins-2.2.21+1.21.1.jar",
       "manifestPath": "mods/neo-origins.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
-      "hash": "21eb35b8f216fd0376f406465d9fdcfa2ae7643eec4a9fd47d54d35ca103e983a1bec27c6917d4961c409f55707d1f82aaf5360bec71b49690251772f6b22d26"
+      "hash": "f8bbaca60e9432be641b69ce4c01a5b52bf2ca7ed4bed3482455debb8c3ec9f63279e72baeb475bdbd295f647a6efc4a36852d3e6bb65fcb77fb80abbe974259"
     },
     {
       "name": "Noisium",
@@ -1043,12 +1107,28 @@
       "hash": "b50c37d2f69d51742d4407d272cea525b428784d2a39338d34b692937320495cd77d47b2d2321b3976713447028f50823e9ba44ca618900eba4ced907985ec84"
     },
     {
+      "name": "Nutritional Balance",
+      "fileName": "nutritionalbalance-1.21.1-7.0.3.jar",
+      "manifestPath": "mods/nutritional-balance.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "5c1522a48d5656d3de7e7403423dab65497a00f6237228e33396547d359ebb52343119e7fb64487e695cdd098f0b03623e368bd8be51c11bb178b1d88058a039"
+    },
+    {
       "name": "OfflineSkins",
       "fileName": "offlineskins-1.21.1-v1a-neoforge.jar",
       "manifestPath": "mods/offlineskins.pw.toml",
       "side": "both",
       "hashFormat": "sha1",
       "hash": "f6f9d5eb4ead456d25af46112a57ee9fa3101a4e"
+    },
+    {
+      "name": "Patchouli",
+      "fileName": "Patchouli-1.21.1-93-NEOFORGE.jar",
+      "manifestPath": "mods/patchouli.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "0b5c172db9a6eeecb5ca44b359a83548c3a60be7ff313959acdfc1e5b8039736c18e57e947d435b52d06da31159d2d02ea36e5742668dbc826308a4c99e4039f"
     },
     {
       "name": "Pipez",
@@ -1060,11 +1140,11 @@
     },
     {
       "name": "Placebo",
-      "fileName": "Placebo-1.21.1-9.9.1.jar",
+      "fileName": "Placebo-1.21.1-9.9.2.jar",
       "manifestPath": "mods/placebo.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
-      "hash": "ba98da321bff664da3ada53ff573a29a55aa11dc5eb50f0ccfe829a076b3ff1771bf27f3a1408646ffd3af7a5f493295ac200860f65736ab357b0f1e5200912b"
+      "hash": "e8b4ba06fdbcdef8f936c39e7ba18bbfd326fad8d2512fd6cec80c899001b506a501b1aeac5eef2a1c2d7dd98f89ae3d94fac357c243027d623e59622bd295b5"
     },
     {
       "name": "playerAnimator",
@@ -1153,6 +1233,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "c13c4da086001c205361905cd3a6c59a76e3c7d4c082265aaf3baf2fd30c79808f6634bca89aba29db5c096aa7da4066f76454093c306c3ae91c6c0d4d63ae0d"
+    },
+    {
+      "name": "Searchables",
+      "fileName": "Searchables-neoforge-1.21.1-1.0.2.jar",
+      "manifestPath": "mods/searchables.pw.toml",
+      "side": "client",
+      "hashFormat": "sha512",
+      "hash": "d0824bac1900142ac9a53e68f7ec3b4c0d33d9366bbd3f1d0d93eed860e5eb6b5e6f5a215a69bfffa70bcb48573ff49b5a12bbaa96096ceac6636000d506027a"
     },
     {
       "name": "Serene Seasons",
@@ -1329,6 +1417,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "8e8837d2ddf7d60d192597d0c53d0fe3cd10858bf1cd015b154bc87a05603c0b849acc966592671d927bdb421c83f3c95f80ce5ba63717825508ef1579437aac"
+    },
+    {
+      "name": "WITS (What Is This Structure?)",
+      "fileName": "wits-neoforge-1.3.1.jar",
+      "manifestPath": "mods/wits.pw.toml",
+      "side": "server",
+      "hashFormat": "sha512",
+      "hash": "8bf6da87a6fc62d74b77c78a2e261d078109fb9faf1da55efd89ab0e559d5b8d6fe12670e2622ba73e510c7d90f711005f5d48f88a8af21b211fd0e314117ba1"
     },
     {
       "name": "William Wythers' Overhauled Overworld",
@@ -3329,7 +3425,7 @@
     {
       "path": "icon.png",
       "hashFormat": "sha256",
-      "hash": "0067fdef6e88899ca36b328ab020dce57878aadb2dc6b031d36f77ac3b24bf7c"
+      "hash": "f96ff73e1c207049a508a08f38133e4f28816f4825f1647cd36122ef4982e81b"
     },
     {
       "path": "kubejs/chest_loot_alexsmobs.json",
