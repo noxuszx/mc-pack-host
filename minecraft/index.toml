@@ -2067,6 +2067,11 @@ hash = "eae581f5bad381846ee73f31f511b91188da20579f2d42f90d828cf8c43bd248"
 metafile = true
 
 [[files]]
+file = "mods/ctm.pw.toml"
+hash = "e0b7b35b16b7bd9bd494a4e32c2b5058bb67fa4b0979e33551fe40247ea937ef"
+metafile = true
+
+[[files]]
 file = "mods/cull-leaves.pw.toml"
 hash = "a9b9623c952949837c1c6827b94b5969241c44825483a901cad12fcda12d40e9"
 metafile = true
@@ -2152,6 +2157,11 @@ hash = "bb3972a97a3915f202ce571fc7b943b2055119a0d70404424505e4dbc811958c"
 metafile = true
 
 [[files]]
+file = "mods/ex-pattern-provider.pw.toml"
+hash = "3424bdca726083f295faf95870da7864ad79db93afc8935d7db26d77698d0bca"
+metafile = true
+
+[[files]]
 file = "mods/fantasy_armor.pw.toml"
 hash = "afa210c4991668ea4b0158f7c95a895dac077925129c2fd569937cd15766f827"
 metafile = true
@@ -2227,8 +2237,18 @@ hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
 metafile = true
 
 [[files]]
+file = "mods/glodium.pw.toml"
+hash = "9aafdd83668c1b903caf0245b0bf2de3bb743befaa78d39e74a95c9933d624ac"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "f7448243d61c3e7c5941896816afb91dd069cef492a2d93ceba9f48e391cdf44"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
 metafile = true
 
 [[files]]
@@ -2244,6 +2264,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "3d47b1d933d04934a606be1cbb67481860c3d68c9ed4efc387c7745d23b732a7"
+metafile = true
+
+[[files]]
+file = "mods/industrial-hellscape.pw.toml"
+hash = "390a8f2143179de585eecd7969cf8f476d0b1749b3a3f61bada869bbebbc6b0b"
 metafile = true
 
 [[files]]
@@ -2424,6 +2449,11 @@ metafile = true
 [[files]]
 file = "mods/offlineskins.pw.toml"
 hash = "83b8806d9acb52c296c26fc8c20d0db9b9d0ecef1ffe2dd845a815c0705f1ddf"
+metafile = true
+
+[[files]]
+file = "mods/paladins-furniture.pw.toml"
+hash = "e733bdbce199e03cfd0ae8be846ccf6eecebffba23f0b0a568fb7c177e508570"
 metafile = true
 
 [[files]]
