@@ -1,0 +1,13 @@
+name = "One Enough Item"
+filename = "OneEnoughItem-neoforge-1.21.1-1.0.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "97fbe428bbb55b4e9cf3dd0aa1bf1c2ff4f1f92d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9405255
+project-id = 1312660

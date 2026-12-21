@@ -1,0 +1,13 @@
+name = "Celestial Artifacts"
+filename = "celestial_artifacts-2.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "eb48a25ebe5a27166dd1e681511a45eb434c5ee6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9432482
+project-id = 988784

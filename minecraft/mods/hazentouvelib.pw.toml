@@ -1,0 +1,13 @@
+name = "HazentouveLib"
+filename = "hazentouvelib-1.0.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ffa3dd3c59dfbcbce77779375a99522a5faac771"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9617408
+project-id = 1528722

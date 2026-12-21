@@ -6,6 +6,16 @@ hash = "74861362fa4cd4d10b2d9f07937526e00c8a2c978ef548f5a7037ba4715261f2"
 metafile = true
 
 [[files]]
+file = "mods/advanced-peripherals.pw.toml"
+hash = "95260471eefa73e63432e990724810d0f6e9fa5e5fca1cbc4dd8124263330c8a"
+metafile = true
+
+[[files]]
+file = "mods/alltheleaks.pw.toml"
+hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
+metafile = true
+
+[[files]]
 file = "mods/almostunified.pw.toml"
 hash = "3805fe2877cffdae5e7bf74d85069a2535daa39a0f3ed766755be49294a07680"
 metafile = true
@@ -116,6 +126,16 @@ hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
 metafile = true
 
 [[files]]
+file = "mods/celestial-artifacts.pw.toml"
+hash = "3fdeaefbf15650c0926a47ae067503430250cc87f5a8795d74df7445aa8eb1df"
+metafile = true
+
+[[files]]
+file = "mods/celestial-core.pw.toml"
+hash = "fd864482cf91792e9f317d5d4fe9ef5c097edc5c78ae2343d5fdd39819260cd3"
+metafile = true
+
+[[files]]
 file = "mods/chunky.pw.toml"
 hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
 metafile = true
@@ -158,6 +178,11 @@ metafile = true
 [[files]]
 file = "mods/create-crafts-additions.pw.toml"
 hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
+metafile = true
+
+[[files]]
+file = "mods/create-high-seas.pw.toml"
+hash = "907376712d141a4fccaa450b6218c02cfe215816221edd80c171c60c5a806b6f"
 metafile = true
 
 [[files]]
@@ -291,6 +316,16 @@ hash = "d8afc73578b90a8e8b513c2648078da7f5d51aa2a0ae4be12f5af244fe9c1d23"
 metafile = true
 
 [[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "1c653566b0cea97e9282c23458a28b7de879e5fd226f5bb3455502adabfc839d"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ultimine-forge.pw.toml"
+hash = "3529bc9c3a7b54933869be1d1d84a948d091c3d6064bbb6b17874d7c153b4dca"
+metafile = true
+
+[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
 metafile = true
@@ -306,8 +341,18 @@ hash = "40c2c5ce4da79d674ee851dd835ac32e5162017053b9748dd79e683d1fd11314"
 metafile = true
 
 [[files]]
+file = "mods/handicap.pw.toml"
+hash = "e21521ecd99710fc2a5c8278d9bd7145ec153235cdb227fbae7155c6a546a296"
+metafile = true
+
+[[files]]
 file = "mods/hazen-n-stuff.pw.toml"
 hash = "fce782d9e0860ca68b66b821d2e13c4698353440a0287c2e800269e372ce9b24"
+metafile = true
+
+[[files]]
+file = "mods/hazentouvelib.pw.toml"
+hash = "3981264a03b5879b937ecebd564e2635eaf91632b649714146c46184271af4c5"
 metafile = true
 
 [[files]]
@@ -366,6 +411,11 @@ hash = "b0c37ca9826781a6bf1373ae02a141b4202037515eb071ec2327410771de6ea5"
 metafile = true
 
 [[files]]
+file = "mods/kaledelights-compat.pw.toml"
+hash = "47cd9cf2647faa864de4047755f73b23edf8b7e531ce0e26940af8e44d1a389b"
+metafile = true
+
+[[files]]
 file = "mods/kaleidoscope-cookery.pw.toml"
 hash = "2b05dcd672642ec2c19e2609c79fdf5c9210737ab14e4ed4924f8e5adc290798"
 metafile = true
@@ -378,6 +428,11 @@ metafile = true
 [[files]]
 file = "mods/kaleidoscope-immersive-eating.pw.toml"
 hash = "64865d867d834b331c12439072e6608fba8af516d8834ae5098e57494324f144"
+metafile = true
+
+[[files]]
+file = "mods/kaleidoscope-lib.pw.toml"
+hash = "ca61285cec3301b2da584579d5ba360deea62ab7d4c648d0eef14e2f6b9a8811"
 metafile = true
 
 [[files]]
@@ -476,6 +531,11 @@ hash = "f527b20bcb20d862d1679b4c02d40fd736690175a95789ec5a810c49063881c4"
 metafile = true
 
 [[files]]
+file = "mods/monsters-spellbooks-iss.pw.toml"
+hash = "9ce74552e93e18469448b4b1a54879776ec85af597cffd60d6cb9e0aff8483e9"
+metafile = true
+
+[[files]]
 file = "mods/moonlight-lib.pw.toml"
 hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
 metafile = true
@@ -511,8 +571,28 @@ hash = "d38b97da42ffdb3f14f6a3d02da73926f2804717dcac62d58bbf8425134fd534"
 metafile = true
 
 [[files]]
+file = "mods/oelib.pw.toml"
+hash = "480ea827487478c3d2a05d88cf2af2718413821c1ab33ca0a994d8ce079ce7b6"
+metafile = true
+
+[[files]]
+file = "mods/offlineskins.pw.toml"
+hash = "83b8806d9acb52c296c26fc8c20d0db9b9d0ecef1ffe2dd845a815c0705f1ddf"
+metafile = true
+
+[[files]]
+file = "mods/one-enough-item.pw.toml"
+hash = "2b31b3e82c597c644e4dc41128e3fc752240de054164694706b932c63ff303e7"
+metafile = true
+
+[[files]]
 file = "mods/opposing-force.pw.toml"
 hash = "b0ae571ed7d81b30e8476aac210d32a9d888ee1c43f13841bdde05b4badf08c2"
+metafile = true
+
+[[files]]
+file = "mods/origins-fantsy-neoorigins.pw.toml"
+hash = "04eda411f3f5133b58b64cf315debf126e22c08750c576843adb08230b6d6c31"
 metafile = true
 
 [[files]]
@@ -563,6 +643,11 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
+
+[[files]]
+file = "mods/quantified-api.pw.toml"
+hash = "ceb833b23cd930d7ec0ee2bca4312722f408bdd4d238e5d5b5dd835c8a95eff7"
 metafile = true
 
 [[files]]
@@ -651,6 +736,16 @@ hash = "fffa5536cc4adc3e9d9d6c5e85c0af62c230eb5b4df22ac693c5e6fb839e289e"
 metafile = true
 
 [[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "7abbd821576ea4f53d1eb07ecb3c75d8b28391b972981ba6e9c7967cb6d80f00"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "cf7a1bb528489487000e6c4af0cbd53aceea6435dbdfae2bc6521f7832ba789a"
+metafile = true
+
+[[files]]
 file = "mods/soul-fire-d.pw.toml"
 hash = "aa7a2c186bf1ce65441be06d1c9a5af18b054098e4bdc37273fb4e75f0d27fc5"
 metafile = true
@@ -671,6 +766,11 @@ hash = "01b4639e01695282a73abaf0ff9473569b1ae8d9fb77eb704d614d34b7256833"
 metafile = true
 
 [[files]]
+file = "mods/spell-engine.pw.toml"
+hash = "a65e897094749b4d09013108abeef19a636a345cfcdd2918d11942bd8751cec5"
+metafile = true
+
+[[files]]
 file = "mods/spell-power-attributes.pw.toml"
 hash = "cc1491f8817a246d40d0222999788e8b3b442474e2c862637e1ef654997f3826"
 metafile = true
@@ -678,6 +778,11 @@ metafile = true
 [[files]]
 file = "mods/stellarity.pw.toml"
 hash = "2a0794f30a563dc48063728a9b452125c4e45749283f103e396ec1890e518a14"
+metafile = true
+
+[[files]]
+file = "mods/storage-drawers.pw.toml"
+hash = "9f0cd1d096b591cb49077fbe4f95a1e24a93354cd9b4d77e74c49af2d29381cf"
 metafile = true
 
 [[files]]
@@ -691,8 +796,23 @@ hash = "b43fd8343ee66b129ea22bcd7ba47ad392e7edc33cb24be0ed604b2225ed0229"
 metafile = true
 
 [[files]]
+file = "mods/supplementaries-squared.pw.toml"
+hash = "ccb454443d90a9bbbd60cfb05cf5cc8bc7235b981c89e40dc7796a41277e56b1"
+metafile = true
+
+[[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "e9f37eb4b771b2eaf99452bfd94c1b202f2a2bc057d41bde404eea02ac76a8c4"
+metafile = true
+
+[[files]]
+file = "mods/the-twilight-forest.pw.toml"
+hash = "9088f93a00bc3242f0239a7115bdcbc4480e19c6120f5396fb3af27d77abda3e"
+metafile = true
+
+[[files]]
+file = "mods/twilight-spellbooks-irons-spells-n-spellbooks.pw.toml"
+hash = "3ad0a5623baecf06df73bb9566662c1fb7eb674c242ffa3e516fa21bb54b088c"
 metafile = true
 
 [[files]]
@@ -703,6 +823,11 @@ metafile = true
 [[files]]
 file = "mods/when-dungeons-arise.pw.toml"
 hash = "485906ff55a5d6ad06070abb80663d6adadc3e4b32f8b52240d8596e7aaef9fa"
+metafile = true
+
+[[files]]
+file = "mods/winds-spellbooks-irons-spells-n-spellbooks-addon.pw.toml"
+hash = "c178c7a026ce8b9a28aee106e4a2662c76f5bbdd900b8b9b0476dafd2782c463"
 metafile = true
 
 [[files]]

@@ -1,6 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import {
+  copyFileSync,
   existsSync,
   mkdirSync,
   readFileSync,
@@ -314,21 +315,27 @@ function toWslPath(winPath) {
   return `/mnt/${match[1].toLowerCase()}/${match[2].replace(/\\/g, '/')}`;
 }
 
-function runPackwizRefresh(cwd) {
-  try {
-    runCommand('packwiz', ['refresh'], cwd);
-    return;
-  } catch (err) {
-    if (err.code !== 'ENOENT' || process.platform !== 'win32') {
-      throw err;
+let useWslPackwiz = false;
+
+function runPackwiz(args, cwd) {
+  if (!useWslPackwiz) {
+    try {
+      runCommand('packwiz', args, cwd);
+      return;
+    } catch (err) {
+      if (err.code !== 'ENOENT' || process.platform !== 'win32') {
+        throw err;
+      }
+      console.log('[export] packwiz not found on Windows PATH; using WSL...');
+      useWslPackwiz = true;
     }
   }
 
-  console.log('[export] packwiz not found on Windows PATH; trying WSL...');
   const wslDir = toWslPath(cwd);
+  const quotedArgs = args.map((a) => `'${a.replace(/'/g, "'\\''")}'`).join(' ');
   runCommand(
     'wsl',
-    ['bash', '-lc', `export PATH="$HOME/go/bin:$PATH"; cd "${wslDir}" && packwiz refresh`],
+    ['bash', '-lc', `export PATH="$HOME/go/bin:$PATH"; cd "${wslDir}" && packwiz ${quotedArgs}`],
     cwd
   );
 }
@@ -437,21 +444,49 @@ async function main() {
     writeFileSync(join(outModsDir, slugFile), formatPwToml(mod));
   }
 
+  let fromCurseForge = 0;
+  let stillUnmatched = [];
+
   if (unmatched.length > 0) {
-    console.warn(`[export] ${unmatched.length} jar(s) could not be matched automatically (likely CurseForge-only or custom):`);
-    for (const name of unmatched) {
+    console.log(`[export] Looking up ${unmatched.length} remaining jar(s) on CurseForge via packwiz...`);
+    for (const fileName of unmatched) {
+      copyFileSync(join(srcModsDir, fileName), join(outModsDir, fileName));
+    }
+
+    // Refresh once so packwiz knows about the copied jars, then run CurseForge detect
+    runPackwiz(['refresh'], outMinecraftDir);
+    runPackwiz(['curseforge', 'detect', '-y'], outMinecraftDir);
+
+    // Any .jar still left in outModsDir was not matched by CurseForge — remove it so we don't commit jars
+    const remainingJars = readdirSync(outModsDir)
+      .filter((f) => f.toLowerCase().endsWith('.jar'))
+      .sort((a, b) => a.localeCompare(b));
+
+    for (const jar of remainingJars) {
+      rmSync(join(outModsDir, jar), { force: true });
+    }
+
+    stillUnmatched = remainingJars;
+    fromCurseForge = unmatched.length - stillUnmatched.length;
+    console.log(`[export] Matched from CurseForge: ${fromCurseForge}`);
+  }
+
+  if (stillUnmatched.length > 0) {
+    console.warn(`[export] ${stillUnmatched.length} jar(s) could not be matched on Modrinth or CurseForge:`);
+    for (const name of stillUnmatched) {
       console.warn(`  - ${name}`);
     }
   }
 
   console.log('[export] Running packwiz refresh...');
-  runPackwizRefresh(outMinecraftDir);
+  runPackwiz(['refresh'], outMinecraftDir);
 
   console.log('[export] Generating drx-index.json...');
   runCommand(process.execPath, [join(__dirname, 'generate-drx-index.mjs')], repoRoot);
 
+  const totalManifests = readdirSync(outModsDir).filter((f) => f.endsWith('.pw.toml')).length;
   console.log('');
-  console.log(`[export] Done! Wrote ${resolvedMods.length} mod manifest(s) to ${outMinecraftDir}`);
+  console.log(`[export] Done! Wrote ${totalManifests} mod manifest(s) to ${outMinecraftDir}`);
 }
 
 main().catch((err) => {

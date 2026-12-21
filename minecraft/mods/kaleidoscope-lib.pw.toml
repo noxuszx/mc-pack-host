@@ -1,0 +1,13 @@
+name = "Kaleidoscope Lib"
+filename = "kaleidoscope_lib-1.1.1-neoforge-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d88ac6058475434f91615dfa8fc318d507707e9a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9393188
+project-id = 1752159

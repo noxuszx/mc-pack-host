@@ -1,0 +1,13 @@
+name = "Kaledelights Compat"
+filename = "kaledelights_compat-1.3.9-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fba9bb098af2498d532176d65d2666b30749cf8f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9290094
+project-id = 1730011

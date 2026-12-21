@@ -19,6 +19,22 @@
       "hash": "b521273ca9500caee79b5b8a71aafaca2ceeb110dbe8e5ccde9b5f5c80c36838bcf730887a35b030c864521696fba539d3bd6762f69e82c4ee7e12707f8c85af"
     },
     {
+      "name": "Advanced Peripherals",
+      "fileName": "AdvancedPeripherals-1.21.1-0.7.62b.jar",
+      "manifestPath": "mods/advanced-peripherals.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "ca384e5439872d36b567b07e12d66a6b42e4894f"
+    },
+    {
+      "name": "AllTheLeaks (Memory Leak Fix)",
+      "fileName": "alltheleaks-1.1.16-1.21.1-neoforge.jar",
+      "manifestPath": "mods/alltheleaks.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "216772b6278e0d99208517a9207721318903f1e5"
+    },
+    {
       "name": "Almost Unified",
       "fileName": "almostunified-neoforge-1.21.1-1.4.2.jar",
       "manifestPath": "mods/almostunified.pw.toml",
@@ -195,6 +211,22 @@
       "hash": "a111e0afd652843051017149517e8d3b24c17264a8484b50958a9ce108a83991c281e5080c7ae4ad56451b87eb16df52874bfef784ec8b4270d2c57e2d0b84e1"
     },
     {
+      "name": "Celestial Artifacts",
+      "fileName": "celestial_artifacts-2.0.5.jar",
+      "manifestPath": "mods/celestial-artifacts.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "eb48a25ebe5a27166dd1e681511a45eb434c5ee6"
+    },
+    {
+      "name": "Celestial Core",
+      "fileName": "celestial_core-2.0.2.jar",
+      "manifestPath": "mods/celestial-core.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "7f2797a30d27353d5826796ff45a2adb23f690af"
+    },
+    {
       "name": "Chunky",
       "fileName": "Chunky-NeoForge-1.4.23.jar",
       "manifestPath": "mods/chunky.pw.toml",
@@ -265,6 +297,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "f3a3ddb5600189da818fc71ea659d17f0d1097c5ad664433eed400b3ecc67d0f9305b348e5b7c5fd872d7a6e51330c7158b3181e77192c576c205a74dd0298ff"
+    },
+    {
+      "name": "Create: High Seas",
+      "fileName": "highseas-0.2.2.jar",
+      "manifestPath": "mods/create-high-seas.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "fc917e883ac72b6834fd3addcd883767e67f43dc"
     },
     {
       "name": "Create",
@@ -475,6 +515,22 @@
       "hash": "e46eb138fbb13a12f37154fb4ec407d64b326475"
     },
     {
+      "name": "FTB Library (NeoForge)",
+      "fileName": "ftb-library-neoforge-2101.1.40.jar",
+      "manifestPath": "mods/ftb-library-forge.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "e5f24391a447754dbc6d37d866981f47d67bb664"
+    },
+    {
+      "name": "FTB Ultimine (NeoForge)",
+      "fileName": "ftb-ultimine-neoforge-2101.1.15.jar",
+      "manifestPath": "mods/ftb-ultimine-forge.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "c96a7cc0b52bf919660ea61c1536cebd9d5773b3"
+    },
+    {
       "name": "Fzzy Config",
       "fileName": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
       "manifestPath": "mods/fzzy-config.pw.toml",
@@ -499,12 +555,28 @@
       "hash": "46fa74d65d64c4e6a660ed01c80da0bf2353a1de08cfc66d7e007096f2b4327900526488c335daba0d69b8ce1b6502a1c6fb681432367b0842441aec86bd5613"
     },
     {
+      "name": "Handicap - Random disabilities",
+      "fileName": "handicap-neoforge-1.7.0-mc1.21.1.jar",
+      "manifestPath": "mods/handicap.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "bc4a0d7e688863993cda6fb9f47555e5adf8a532"
+    },
+    {
       "name": "Hazen 'n Stuff",
       "fileName": "hazennstuff-1.4.0.14.jar",
       "manifestPath": "mods/hazen-n-stuff.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
       "hash": "e7e9bc4e208501348e5b2b012a85b37af27ab08b04d3d6f968b17df47b152f7345d5ffeac5a811f5593e225c8767c928c2a13b1304a6ecd18b4bca2bf1c4945d"
+    },
+    {
+      "name": "HazentouveLib",
+      "fileName": "hazentouvelib-1.0.14.jar",
+      "manifestPath": "mods/hazentouvelib.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "ffa3dd3c59dfbcbce77779375a99522a5faac771"
     },
     {
       "name": "Hexerei",
@@ -595,6 +667,14 @@
       "hash": "65e9ed5d032e6f284dbdc7f5a41ca43f35ffb9e086419105ee6b360333b1349dc5967bf6ca250f8f02adf73326318945b6c4e57624c0e0a09fc566731e328bc1"
     },
     {
+      "name": "Kaledelights Compat",
+      "fileName": "kaledelights_compat-1.3.9-neoforge.jar",
+      "manifestPath": "mods/kaledelights-compat.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "fba9bb098af2498d532176d65d2666b30749cf8f"
+    },
+    {
       "name": "Kaleidoscope Cookery",
       "fileName": "kaleidoscopecookery-1.7.0-neoforge-mc1.21.1.jar",
       "manifestPath": "mods/kaleidoscope-cookery.pw.toml",
@@ -617,6 +697,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "d65bbc1c7cd13c63ec185202dafe748cf4e679779415b8c0f183ce6ddf06c35cb9add128dae0e3b7f27a99e82934344b1fb1ce6e889cbcf7c35f1ac8777a57dc"
+    },
+    {
+      "name": "Kaleidoscope Lib",
+      "fileName": "kaleidoscope_lib-1.1.1-neoforge-mc1.21.1.jar",
+      "manifestPath": "mods/kaleidoscope-lib.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "d88ac6058475434f91615dfa8fc318d507707e9a"
     },
     {
       "name": "Kaleidoscope Nether",
@@ -771,6 +859,14 @@
       "hash": "4185d008edd73eec89797b1fde628f6e775129deac9db92ac77f16e05d095683fec3440a6afa1e2e5bd2401cad5b60605cd022fa6379bf18e55723def3af6889"
     },
     {
+      "name": "Monsters & Spellbooks: Iron's Spells 'n Spellbooks Addon",
+      "fileName": "monsterspellbooks-0.0.16.3.jar",
+      "manifestPath": "mods/monsters-spellbooks-iss.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "b3aa89fd081bf4bfaf8d0f4380bcdc393c66ab0e"
+    },
+    {
       "name": "Moonlight Lib",
       "fileName": "moonlight-1.21.1-3.9.3-neoforge.jar",
       "manifestPath": "mods/moonlight-lib.pw.toml",
@@ -827,12 +923,44 @@
       "hash": "327f828d09b0a7365b31c9eae253969c2a18c6581fdc0b93032e5ccac813eaf3c09d84cf1cddc6242f5930a508f24b21e355e4998ff57c811586e8f983e66919"
     },
     {
+      "name": "One Enough Lib",
+      "fileName": "oelib-neoforge-1.21.1-0.3.2.jar",
+      "manifestPath": "mods/oelib.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "1a7131618d5b3e2030729e149098e2f3114dd43e"
+    },
+    {
+      "name": "OfflineSkins",
+      "fileName": "offlineskins-1.21.1-v1a-neoforge.jar",
+      "manifestPath": "mods/offlineskins.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "f6f9d5eb4ead456d25af46112a57ee9fa3101a4e"
+    },
+    {
+      "name": "One Enough Item",
+      "fileName": "OneEnoughItem-neoforge-1.21.1-1.0.10.jar",
+      "manifestPath": "mods/one-enough-item.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "97fbe428bbb55b4e9cf3dd0aa1bf1c2ff4f1f92d"
+    },
+    {
       "name": "Opposing Force",
       "fileName": "Opposing-Force-1.21.1-3.0.0-beta9-hotfix.jar",
       "manifestPath": "mods/opposing-force.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
       "hash": "e9ef6c21a5235c7f34e03f97996d6b9ae12c335acd3e499cc30ecc0d875dc2a465d3334dd0b3731fa7c2727485ce05c9e08e7e48084991edb069ea4221100582"
+    },
+    {
+      "name": "Origins Fantasy for NeoOrigins",
+      "fileName": "Origins-Fantasy-1.21.1-NeoOrigins-1.1.3.jar",
+      "manifestPath": "mods/origins-fantsy-neoorigins.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "3208b26f03316b3778148e97bd5b4c3d39b48a8e"
     },
     {
       "name": "Particle Core",
@@ -913,6 +1041,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484"
+    },
+    {
+      "name": "[QAPI] | Quantified API",
+      "fileName": "quantified api-omni-2.2.4.jar",
+      "manifestPath": "mods/quantified-api.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "b0da726a7b5d6729102d26c219b2187945df0d4c"
     },
     {
       "name": "Quark",
@@ -1051,6 +1187,22 @@
       "hash": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390"
     },
     {
+      "name": "Sophisticated Backpacks",
+      "fileName": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+      "manifestPath": "mods/sophisticated-backpacks.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "f6ac97e9792aaa57c6988f12d45c8c06a44f7380"
+    },
+    {
+      "name": "Sophisticated Core",
+      "fileName": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
+      "manifestPath": "mods/sophisticated-core.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "6dafe753af446add8477b294f6ae47cfbb9a70d0"
+    },
+    {
       "name": "Soul Fire'd",
       "fileName": "soul-fire-d-neoforge-1.21-6.1.0.jar",
       "manifestPath": "mods/soul-fire-d.pw.toml",
@@ -1083,6 +1235,14 @@
       "hash": "070e37722ad664d6ccd76f200abf5e8c64d401af51aa79e2fae4e8a016fb3c4b655c2cc2c44ef11d83f618f59633c1988991f629746dc0e8d50486df9cb0985c"
     },
     {
+      "name": "Spell Engine",
+      "fileName": "spell_engine-neoforge-1.10.9+1.21.1.jar",
+      "manifestPath": "mods/spell-engine.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "ca6deb6ee834f53b05bc09822ad706199c810da6"
+    },
+    {
       "name": "Spell Power Attributes",
       "fileName": "spell_power-neoforge-1.6.0+1.21.1.jar",
       "manifestPath": "mods/spell-power-attributes.pw.toml",
@@ -1097,6 +1257,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "d33f2b2760f5b4cd82626143703c59eb36ee835deecdbab6fc14b4c4aae89794ad499b9314eebbab75b44d82705ae2b9da40058f98f8f0ebc9ac38bbb435fc37"
+    },
+    {
+      "name": "Storage Drawers",
+      "fileName": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
+      "manifestPath": "mods/storage-drawers.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "5347db4d1150b132841bd124d1608f812bf8076f"
     },
     {
       "name": "Structure Layout Optimizer",
@@ -1115,12 +1283,36 @@
       "hash": "e5c433ce500f1f9350b41e804aca28d80a2fb4b72d01bb997aca59968c9e255eacfccd0fafd804e2c07ab5b4dba7448211fb827453467727de2b64bf2826ce6b"
     },
     {
+      "name": "Supplementaries Squared",
+      "fileName": "suppsquared-neoforge-1.21-1.2.18.jar",
+      "manifestPath": "mods/supplementaries-squared.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "0b6845d2afd22f91275a69ad270a0f0ecbfaebe3"
+    },
+    {
       "name": "Supplementaries",
       "fileName": "supplementaries-1.21.1-4.1.4-neoforge.jar",
       "manifestPath": "mods/supplementaries.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
       "hash": "13bee8c952bdcd3ad646da308b0b919be4bb35e19e33481cb9281d67279e63a638213a7064c0528709e4aceec2dea197ea360f0b4b83702e65b28f597bee7e96"
+    },
+    {
+      "name": "The Twilight Forest",
+      "fileName": "twilightforest-1.21.1-4.8.3345-universal.jar",
+      "manifestPath": "mods/the-twilight-forest.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "9cfd4154928433e2f1f6cfc3deb48c284debb580"
+    },
+    {
+      "name": "Twilight Spellbooks: Iron's Spells 'n Spellbooks Addon",
+      "fileName": "twilight_spellbooks-1.2.0.jar",
+      "manifestPath": "mods/twilight-spellbooks-irons-spells-n-spellbooks.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "1980ea704d143b707b0dc42c9363f4cf712258ee"
     },
     {
       "name": "Waystones",
@@ -1137,6 +1329,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "cf87e06c8a49c9147fac2cf4d218d0e0eb56bb75819ab85f84ed7ae775bb3e259e2ebd5c423696d4d9026f6a69698babf5e7c82c74e480fbbf107359ef30a97e"
+    },
+    {
+      "name": "Wind's Spellbooks : Iron's Spells 'n Spellbooks Addon",
+      "fileName": "wind_spellbooks-1.0.5.jar",
+      "manifestPath": "mods/winds-spellbooks-irons-spells-n-spellbooks-addon.pw.toml",
+      "side": "both",
+      "hashFormat": "sha1",
+      "hash": "8744886899bc245ae147a44baa2b183689cec7da"
     },
     {
       "name": "Wizards (RPG Series)",
