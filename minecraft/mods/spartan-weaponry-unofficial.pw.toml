@@ -1,0 +1,13 @@
+name = "Spartan Weaponry Unofficial"
+filename = "spartan_weaponry_unofficial-1.2.4-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/w8V2GMiK/versions/oAeYGjm9/spartan_weaponry_unofficial-1.2.4-1.21.1.jar"
+hash-format = "sha512"
+hash = "070e37722ad664d6ccd76f200abf5e8c64d401af51aa79e2fae4e8a016fb3c4b655c2cc2c44ef11d83f618f59633c1988991f629746dc0e8d50486df9cb0985c"
+
+[update]
+[update.modrinth]
+mod-id = "w8V2GMiK"
+version = "oAeYGjm9"

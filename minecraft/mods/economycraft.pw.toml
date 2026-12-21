@@ -1,0 +1,13 @@
+name = "EconomyCraft"
+filename = "economycraft-neoforge-1.11.0_1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H4o5bO7g/versions/GRViMoHf/economycraft-neoforge-1.11.0_1.21.1.jar"
+hash-format = "sha512"
+hash = "0b33e413f67c49638f915a52137c3efdc8717a3744302e0783de9c3db262df4cd70ac551e249c4cb9b19d51244b8b2360fb1e76d0bc08eef886fec22e70ed605"
+
+[update]
+[update.modrinth]
+mod-id = "H4o5bO7g"
+version = "GRViMoHf"

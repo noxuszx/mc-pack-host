@@ -1,0 +1,13 @@
+name = "Relics"
+filename = "relics-1.21.1-0.12.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OCJRPujW/versions/T5GaOUso/relics-1.21.1-0.12.13.jar"
+hash-format = "sha512"
+hash = "75437938dc126d8a1f197f163d7bd72115f601b205dedab70666c1ef04e7202ffa335fc5a61aff13fe9ab5db1c2159f3bddf748027f5f3183209888f2fdef360"
+
+[update]
+[update.modrinth]
+mod-id = "OCJRPujW"
+version = "T5GaOUso"

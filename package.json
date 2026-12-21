@@ -1,7 +1,8 @@
 {
-  "name": "drx-mods-client",
+  "name": "mc-pack-host",
   "private": true,
   "scripts": {
+    "export": "node scripts/export-pack.mjs",
     "generate-index": "node scripts/generate-drx-index.mjs",
     "build": "npm run generate-index && node scripts/build-cloudflare-pages.mjs"
   }

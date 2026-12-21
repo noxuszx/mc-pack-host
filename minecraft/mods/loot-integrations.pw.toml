@@ -1,13 +1,13 @@
 name = "Loot Integrations"
-filename = "lootintegrations-1.21.1-4.7.jar"
-side = "both"
+filename = "lootintegrations-1.21.1-4.9.jar"
+side = "server"
 
 [download]
-hash-format = "sha1"
-hash = "ba601fe630f444d974838bfd80a185a0e3e0309c"
 mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "6adc473d1b762c6e2ce65b7d246519ceadbf1eb6"
 
 [update]
 [update.curseforge]
-file-id = 6640970
+file-id = 9600289
 project-id = 580689

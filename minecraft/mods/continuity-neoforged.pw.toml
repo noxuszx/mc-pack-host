@@ -1,0 +1,13 @@
+name = "Continuity: NeoForged"
+filename = "ContinuityNeoForge-3.0.13-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AOAMhINn/versions/P8RhPA0Y/ContinuityNeoForge-3.0.13%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "7cdfba809b4d18c48c9d845f7a0f03d0fb7b525aa1225e0a8a2db1cde5da501d68bacf6c71a78a8e6f214c7af8546365e5a96723ed2c27ddcc7f0692b40d9eee"
+
+[update]
+[update.modrinth]
+mod-id = "AOAMhINn"
+version = "P8RhPA0Y"

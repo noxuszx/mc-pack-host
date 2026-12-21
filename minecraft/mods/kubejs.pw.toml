@@ -1,13 +1,13 @@
 name = "KubeJS"
-filename = "kubejs-neoforge-2101.7.2-build.368.jar"
+filename = "kubejs-neoforge-2101.7.2-build.381.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "cd8e1e392d642e4d0f1fbc099d93da105c263d0d"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/umyGl7zF/versions/GDXCpKlp/kubejs-neoforge-2101.7.2-build.381.jar"
+hash-format = "sha512"
+hash = "f8286f9f371d0c1fb2b37e56b1dbb359dcfc5a9064a7384cbf6722450f5b5a77f05f55688d7a338b500a6f49590d51e3d3541664dfc0296e50fe573a34e5a529"
 
 [update]
-[update.curseforge]
-file-id = 8083208
-project-id = 238086
+[update.modrinth]
+mod-id = "umyGl7zF"
+version = "GDXCpKlp"

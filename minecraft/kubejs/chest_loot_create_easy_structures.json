@@ -1,9 +1,0 @@
-{
-	"mod": "create_easy_structures",
-	"total_chest_tables": 3,
-	"loot_tables": [
-		"create_easy_structures:chests/epic_chest",
-		"create_easy_structures:chests/common_chest",
-		"create_easy_structures:chests/rare_chest"
-	]
-}

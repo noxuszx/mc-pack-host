@@ -1,12 +1,12 @@
-name = "DRX - Reforged"
-version = "0.1.0"
+name = "DRX - Magic & Dragons"
+version = "1.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "18748380bf27a2c2106c74808e9e9efa462aeb9bf66528b0553b01f54b70d0ea"
+hash = "957b52aff974bad99427a80395ef4f36c44ec3c34c1e2f80b2665771848a918e"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.235"
+neoforge = "21.1.268"

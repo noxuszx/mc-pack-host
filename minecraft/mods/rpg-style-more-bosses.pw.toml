@@ -1,0 +1,13 @@
+name = "RPG Style More Bosses"
+filename = "RPG_Style_More_Bosses_1.0.3_NeoForge_1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eBXJ8CpW/versions/6sRUbrjo/RPG_Style_More_Bosses_1.0.3_NeoForge_1.21.1.jar"
+hash-format = "sha512"
+hash = "44c3379732b35048c9fecf9588eed56af16009e3fa1e9d51af1650c487b8e618f09299dba8354bd2b91a3506b516a1a59663254268934280c0693f93f5629686"
+
+[update]
+[update.modrinth]
+mod-id = "eBXJ8CpW"
+version = "6sRUbrjo"

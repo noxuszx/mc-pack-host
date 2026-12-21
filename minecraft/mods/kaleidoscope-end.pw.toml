@@ -1,0 +1,13 @@
+name = "Kaleidoscope End"
+filename = "kaleidoscope_end-1.1.3-neoforge+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8GKUHBM6/versions/4QWLHfJ9/kaleidoscope_end-1.1.3-neoforge%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "01ad0c4f52dfdcaf74861a885ada2c814da3bf730c5f8a7cd026226e2ca7a13a24bd41fc1aac1c51e54f767c40180baf3d561247c762c61700509a3edd061525"
+
+[update]
+[update.modrinth]
+mod-id = "8GKUHBM6"
+version = "4QWLHfJ9"

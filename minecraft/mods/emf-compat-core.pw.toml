@@ -1,0 +1,13 @@
+name = "EMF Compat: Core"
+filename = "emf_compat_core_neoforge_1.21.1_2.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hbGct5uU/versions/upzqIWB0/emf_compat_core_neoforge_1.21.1_2.4.0.jar"
+hash-format = "sha512"
+hash = "08928236e3bb873a2c2857f0eca950198c9a85ecaf7f6a44c93042bbb2911fcd15dcc38f6ab7a769bf32a8dec342448532be8ffd5e3eda60ca6beae744999393"
+
+[update]
+[update.modrinth]
+mod-id = "hbGct5uU"
+version = "upzqIWB0"
