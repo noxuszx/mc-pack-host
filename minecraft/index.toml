@@ -81,6 +81,11 @@ hash = "12b0b7e34d631a5f2b6a544bb0a549d48201671feac81a9ce0766db091adbd6e"
 metafile = true
 
 [[files]]
+file = "mods/betterf3.pw.toml"
+hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
+metafile = true
+
+[[files]]
 file = "mods/book-of-dragons.pw.toml"
 hash = "f5b3ec2cd8918bead12de30efac8b306055f29740a620e668848acec540c5dea"
 metafile = true
@@ -171,6 +176,11 @@ hash = "50f0fe22bec82ed6336a259931394271a1ebb71bb77e682ee233d96134305ccd"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-mekanism-compatibility-rework.pw.toml"
+hash = "f1f50462ebd0b6a3d0fbd198c72d2477530060de0026b413982448fc419f786c"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
 metafile = true
@@ -218,6 +228,11 @@ metafile = true
 [[files]]
 file = "mods/display-delight.pw.toml"
 hash = "063634f47239896738fe3c27d33e3449f6f69cdef4400e2852240b2acf5fdfab"
+metafile = true
+
+[[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "9f511e824978b45d8d90244e921dafcbb9bc01d1e4aced66afac71740ffa5ff6"
 metafile = true
 
 [[files]]
@@ -288,11 +303,6 @@ metafile = true
 [[files]]
 file = "mods/farmer-s-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
-metafile = true
-
-[[files]]
-file = "mods/farsight.pw.toml"
-hash = "3d7d44a0c743000dad4eb6962627b67b08ea53cdda03f51fe47b651027210049"
 metafile = true
 
 [[files]]
@@ -372,7 +382,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "c38373daf55d840c4e26a982a89a45e13636ecbc036347dd762d602ba9febab1"
+hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
@@ -596,8 +606,8 @@ hash = "04eda411f3f5133b58b64cf315debf126e22c08750c576843adb08230b6d6c31"
 metafile = true
 
 [[files]]
-file = "mods/particle-core.pw.toml"
-hash = "b6352943fa6f6c090d9ccd8756bf24db54da9eef2de01ba92912bcfdd47ff8fc"
+file = "mods/patpat-mod-plugin.pw.toml"
+hash = "0b24c1d1c740b7b5dfba1afc97c9fadd0e6fce127de8ed8d5e3b568f57bed9ac"
 metafile = true
 
 [[files]]
@@ -658,6 +668,11 @@ metafile = true
 [[files]]
 file = "mods/reconnectible-chains.pw.toml"
 hash = "8f607abf7d744c7e2b28e100ee4b033da7aff88319a120af5be9d1965e2c1b1e"
+metafile = true
+
+[[files]]
+file = "mods/refined-storage-jei-integration.pw.toml"
+hash = "fd3e3dd73614b09899f5a445f989fd4f43c36a67e6a4c986f1263edbc5239944"
 metafile = true
 
 [[files]]
@@ -726,13 +741,18 @@ hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
+metafile = true
+
+[[files]]
 file = "mods/sinew.pw.toml"
 hash = "a6ebf4a08df1f09a74f56059078e10747517a5ba8c0eb5a938e6755faeca5e7a"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "fffa5536cc4adc3e9d9d6c5e85c0af62c230eb5b4df22ac693c5e6fb839e289e"
+hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
 
 [[files]]
@@ -813,6 +833,11 @@ metafile = true
 [[files]]
 file = "mods/twilight-spellbooks-irons-spells-n-spellbooks.pw.toml"
 hash = "3ad0a5623baecf06df73bb9566662c1fb7eb674c242ffa3e516fa21bb54b088c"
+metafile = true
+
+[[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "2684f71394862cff4c20d0f4d8491c0f86f12e66879381295e9088e0eded025d"
 metafile = true
 
 [[files]]

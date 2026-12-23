@@ -1,0 +1,13 @@
+name = "Create Aeronautics: Mekanism Compatibility Rework"
+filename = "create_mekanism_compat-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2904604369fb9c373c920f99863790630ce0ef02"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8584633
+project-id = 1640983
