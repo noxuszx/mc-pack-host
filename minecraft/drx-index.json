@@ -59,14 +59,6 @@
       "hash": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f"
     },
     {
-      "name": "Armor Model API",
-      "fileName": "armor_model_api-neoforge-1.1.0+1.21.1.jar",
-      "manifestPath": "mods/armor-model-api.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "01c6d40824aaacbfcf3b57a8e368959f7a16e067dbf397b55e5dd7803bd9e65595b8967c0c1a19dfbbd46e1fb2c7ad2e2adf968509ec8fc1a2e77e8623c61c68"
-    },
-    {
       "name": "AsyncParticles",
       "fileName": "AsyncParticles-21.1.4.14+1.21.1.jar",
       "manifestPath": "mods/asyncparticles.pw.toml",
@@ -163,14 +155,6 @@
       "hash": "78d4577a8e8fbb241216968475dd73f5b9e5efeb7da802b18a4e6c290e49af6cb4a5676e9855d0d8ff3613f967812e4bd363bbb9196c17c954d19454f84b2214"
     },
     {
-      "name": "Bundle API",
-      "fileName": "bundle-api-neoforge-1.1.0.jar",
-      "manifestPath": "mods/bundle-api.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "b9775122f35f84a361342b1968ba132ab627d2b253d46e2382283af57f9d3f53e6138bb9afe7b32e992f63317c84ccadb78ec28e2791b5f97dbe9c65e4a5d289"
-    },
-    {
       "name": "Butchery",
       "fileName": "butchery-5.3.1-neoforge-1.21.1.jar",
       "manifestPath": "mods/butchery.pw.toml",
@@ -249,14 +233,6 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d"
-    },
-    {
-      "name": "Cobweb",
-      "fileName": "cobweb-neoforge-1.21-1.4.0.jar",
-      "manifestPath": "mods/cobweb.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "0d258ce908e6c337bfc66452c90037e4dfe871f77da32297a108b7a9ef94d178007b1f66fa1dfda4d3e68e31755ae19636f15098da6ccfc25b2a46b4bf092248"
     },
     {
       "name": "Colorwheel",
@@ -363,14 +339,6 @@
       "hash": "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0"
     },
     {
-      "name": "Cushion Backport",
-      "fileName": "cushionbackport-1.21.1-NeoForge-1.0.5.jar",
-      "manifestPath": "mods/cushion-backport.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "cad1d266f526eda70dc4e59725fc51204e74c17a75b462d9854a642a683cc739e73b3f1387f1fb27639b13554841bfbda8c98dd39199efe7c1b11b4a58f3d641"
-    },
-    {
       "name": "Display Delight",
       "fileName": "displaydelight-1.7.0.jar",
       "manifestPath": "mods/display-delight.pw.toml",
@@ -401,22 +369,6 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "bc1fccb3b2bae54119f4fd32030d88b32bfb362e706d8c75600f7909d15ca5db9b7cbd08e9e7fa71c79275f6b19e4c1a358586fefb24008e6b002ccb482a4a18"
-    },
-    {
-      "name": "EMF Compat: Core",
-      "fileName": "emf_compat_core_neoforge_1.21.1_2.4.0.jar",
-      "manifestPath": "mods/emf-compat-core.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "08928236e3bb873a2c2857f0eca950198c9a85ecaf7f6a44c93042bbb2911fcd15dcc38f6ab7a769bf32a8dec342448532be8ffd5e3eda60ca6beae744999393"
-    },
-    {
-      "name": "[EMF] Entity Model Features",
-      "fileName": "entity_model_features-3.3.15-1.21-neoforge.jar",
-      "manifestPath": "mods/emf-entity-model-features.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "4701c1d5d94a766a649991f4563784567d2879b097c4373c0251af3e4aafaa9712ff7b25870385103216624094035f2de5f4b39455732af11fa0d138f510ceb3"
     },
     {
       "name": "EMI",
@@ -451,28 +403,12 @@
       "hash": "4cf3d3ff4ff604d40ad8695dbcda02c1bf1663a0674747f34182c2d7a06f3bcafd47719a9a434b0166f9035163037d7bac27ba5ab99003c84e5cb911d08e5e2f"
     },
     {
-      "name": "[ETF] Entity Texture Features",
-      "fileName": "entity_texture_features-7.2.8-1.21-neoforge.jar",
-      "manifestPath": "mods/etf-entity-texture-features.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "5997b20db4a0ed29d8199bdedf0fa2e9c31c3810b86de2a08edb90af8a8eae022da2cfe15bd7b9e36f7db79ef8cf70c7b4d68e863b1152933ee8ccf24e2572f6"
-    },
-    {
       "name": "Exposure",
       "fileName": "exposure-neoforge-1.21.1-1.9.21.jar",
       "manifestPath": "mods/exposure.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
       "hash": "920602f69d1b115956553a351538a0d75b48fc7a2df3a0c8c9c83b7f046d32a46c7b77ad530f9e4119d3b6e4ed405f76133aedbf3135e5ece12435e14a84fef4"
-    },
-    {
-      "name": "Fantastic Wings",
-      "fileName": "fantasticwings-v21.1.3-mc1.21.1-neoforge.jar",
-      "manifestPath": "mods/fantastic-wings.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "46524eaef36f58a94cf13d6d0071f36b47f5ec55ab10514a106a8609499dbe6f0265a579b3b2edbd9db609527f31f6a8122c4c0515badc8f9cc3223b5c0da269"
     },
     {
       "name": "Fantasy Armor (Medieval Series)",
@@ -563,22 +499,6 @@
       "hash": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33"
     },
     {
-      "name": "Ghost",
-      "fileName": "ghosts-neoforge-1.21.1-1.4.0.jar",
-      "manifestPath": "mods/ghost.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "46fa74d65d64c4e6a660ed01c80da0bf2353a1de08cfc66d7e007096f2b4327900526488c335daba0d69b8ce1b6502a1c6fb681432367b0842441aec86bd5613"
-    },
-    {
-      "name": "Handicap - Random disabilities",
-      "fileName": "handicap-neoforge-1.7.0-mc1.21.1.jar",
-      "manifestPath": "mods/handicap.pw.toml",
-      "side": "both",
-      "hashFormat": "sha1",
-      "hash": "bc4a0d7e688863993cda6fb9f47555e5adf8a532"
-    },
-    {
       "name": "Hazen 'n Stuff",
       "fileName": "hazennstuff-1.4.0.14.jar",
       "manifestPath": "mods/hazen-n-stuff.pw.toml",
@@ -635,14 +555,6 @@
       "hash": "12592aa6048ca00dad61fe5869e6c1ca8e73df90cc4682f9dadf73b63bdda12c1d4fb804065f5af952b0457c95b755fdd8963f20c0e489f835b7076f07cc50d4"
     },
     {
-      "name": "Integrated Villages",
-      "fileName": "integrated_villages-1.4.0+1.21.1-neoforge.jar",
-      "manifestPath": "mods/integrated-villages.pw.toml",
-      "side": "server",
-      "hashFormat": "sha512",
-      "hash": "f58e5b86b12503b29aa24e2b75ba24fa00343ecbba116b9e2b19137b16d44969f9602c8ae97c3dc728c1b3fbd612f2db35d127fed7bd462f0c422385ca2fa50a"
-    },
-    {
       "name": "Iris Shaders",
       "fileName": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "manifestPath": "mods/iris-shaders.pw.toml",
@@ -667,6 +579,22 @@
       "hash": "05309957ea3fee35c337b001b8a6d9d457a2d299f1c36ab376de18fae10a8d7ae61688b0a746ddde15667bab532627999e7c8ae140f23e9af721c4a0e642d957"
     },
     {
+      "name": "Jade Addons (Neo/Forge)",
+      "fileName": "JadeAddons-1.21.1-NeoForge-6.1.2.jar",
+      "manifestPath": "mods/jade-addons-neo-forge.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "7fc0f413a73e11af6463cc246d9390e0cbe14ff46d0778d9893be59bb1dbbf300a745cc50731412ab4a940f7fe06e5433fa61a423a38ff64b6c6742c5ee62c7b"
+    },
+    {
+      "name": "Jade Sable Compat",
+      "fileName": "sablejade-1.3.0.jar",
+      "manifestPath": "mods/jade-sable-compat.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "20a0b808b5e1ea0e7251bd9ac5161bd96cf504b054f27f85343980956980210be6b364e8d6cbadbde9a6588550afd24e66ee5f17480839998772dc9de719ad64"
+    },
+    {
       "name": "Jade 🔍",
       "fileName": "Jade-1.21.1-NeoForge-15.11.0.jar",
       "manifestPath": "mods/jade.pw.toml",
@@ -683,14 +611,6 @@
       "hash": "65e9ed5d032e6f284dbdc7f5a41ca43f35ffb9e086419105ee6b360333b1349dc5967bf6ca250f8f02adf73326318945b6c4e57624c0e0a09fc566731e328bc1"
     },
     {
-      "name": "Kaledelights Compat",
-      "fileName": "kaledelights_compat-1.3.9-neoforge.jar",
-      "manifestPath": "mods/kaledelights-compat.pw.toml",
-      "side": "both",
-      "hashFormat": "sha1",
-      "hash": "fba9bb098af2498d532176d65d2666b30749cf8f"
-    },
-    {
       "name": "Kaleidoscope Cookery",
       "fileName": "kaleidoscopecookery-1.7.0-neoforge-mc1.21.1.jar",
       "manifestPath": "mods/kaleidoscope-cookery.pw.toml",
@@ -699,36 +619,12 @@
       "hash": "426dcca05c564c1235caf90382222d76bedfe82bc788ac744b16025808d8192899f9b33db1425b5e083c73851428edd7ed02a3212f687c7f309f0a2ce56ea2cf"
     },
     {
-      "name": "Kaleidoscope End",
-      "fileName": "kaleidoscope_end-1.1.3-neoforge+mc1.21.1.jar",
-      "manifestPath": "mods/kaleidoscope-end.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "01ad0c4f52dfdcaf74861a885ada2c814da3bf730c5f8a7cd026226e2ca7a13a24bd41fc1aac1c51e54f767c40180baf3d561247c762c61700509a3edd061525"
-    },
-    {
       "name": "Kaleidoscope: Immersive Eating",
       "fileName": "kaleidoscope_ImmersiveEating-neoforge1.21.1-1.5.6.jar",
       "manifestPath": "mods/kaleidoscope-immersive-eating.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
       "hash": "d65bbc1c7cd13c63ec185202dafe748cf4e679779415b8c0f183ce6ddf06c35cb9add128dae0e3b7f27a99e82934344b1fb1ce6e889cbcf7c35f1ac8777a57dc"
-    },
-    {
-      "name": "Kaleidoscope Lib",
-      "fileName": "kaleidoscope_lib-1.1.1-neoforge-mc1.21.1.jar",
-      "manifestPath": "mods/kaleidoscope-lib.pw.toml",
-      "side": "both",
-      "hashFormat": "sha1",
-      "hash": "d88ac6058475434f91615dfa8fc318d507707e9a"
-    },
-    {
-      "name": "Kaleidoscope Nether",
-      "fileName": "kaleidoscope_nether-1.1.4-neoforge+mc1.21.1.jar",
-      "manifestPath": "mods/kaleidoscope-nether.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "7bae7eb68b0132556e23420f5f20c52456482d53f5e3c6354c393c7ee7b33b48059b740cedb01eacd0847af2cf0182312b660660e0deeb780638471438d67002"
     },
     {
       "name": "Kaleidoscope Tavern",
@@ -763,52 +659,12 @@
       "hash": "f8286f9f371d0c1fb2b37e56b1dbb359dcfc5a9064a7384cbf6722450f5b5a77f05f55688d7a338b500a6f49590d51e3d3541664dfc0296e50fe573a34e5a529"
     },
     {
-      "name": "[Let's Do] Farm & Charm",
-      "fileName": "letsdo-farm_and_charm-neoforge-1.1.30.jar",
-      "manifestPath": "mods/let-s-do-farm-charm.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "9d7114d0a4d4dee37de17514f3db87972a2f78d00d3c632e35547200fdbb6f835ea8e704c2046657c82e3cce128bf3660169267743f75b48dd46c4dcb0b6a347"
-    },
-    {
-      "name": "[Let's Do] Foundation",
-      "fileName": "letsdo-foundation-neoforge-1.1.0.jar",
-      "manifestPath": "mods/let-s-do-foundation.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "50f777b086b6dceaf01ff6c4aab7816b2a4d76ebecd639aad94548168ae3cde29ad64d34746529956eff49b094916382fdc05f7df896b1d2cda7a36d3bcc10d4"
-    },
-    {
       "name": "Lithium",
       "fileName": "lithium-neoforge-0.15.4+mc1.21.1.jar",
       "manifestPath": "mods/lithium.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
       "hash": "2735da2088b88a8bdcd4ad02a2b6fffbfd3925557cefd4fa54b5477dfb9e582ea7f521300c060f57dff1325dd21bff276b7333363ad3371ed6893e3de9eca9cd"
-    },
-    {
-      "name": "Loot Integrations: Integrated Dungeons, Villages & Strongholds & Cataclysm",
-      "fileName": "lootintegrations_integrated-1.6.jar",
-      "manifestPath": "mods/loot-integrations-integrated-dungeons-villages.pw.toml",
-      "side": "server",
-      "hashFormat": "sha1",
-      "hash": "6263d1799dcb3b43cfa60948e451c6aa8965146b"
-    },
-    {
-      "name": "Loot Integrations: When Dungeons Arise & Co",
-      "fileName": "lootintegration_wda-1.8.jar",
-      "manifestPath": "mods/loot-integrations-when-dungeons-arise.pw.toml",
-      "side": "server",
-      "hashFormat": "sha1",
-      "hash": "d5b8cd7712e9c6db2202b77e3ce3c115640b8395"
-    },
-    {
-      "name": "Loot Integrations",
-      "fileName": "lootintegrations-1.21.1-4.9.jar",
-      "manifestPath": "mods/loot-integrations.pw.toml",
-      "side": "server",
-      "hashFormat": "sha1",
-      "hash": "6adc473d1b762c6e2ce65b7d246519ceadbf1eb6"
     },
     {
       "name": "LootJS: KubeJS Addon",
@@ -899,14 +755,6 @@
       "hash": "440573d65ac6068aa6adeb4a6851a2a49d40ac86cbb15578e96eeef736fe2967cf12fc0a288b03c0ed4a7bed325d4986c8f5186d3be6b97a57b84be52e963b24"
     },
     {
-      "name": "More Relics",
-      "fileName": "morerelics-1.8.0-forRelics-0.12.13-1.0-1.21.1.jar",
-      "manifestPath": "mods/more-relics.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "7c48cae4334d52c94de4f94af133ee75e14eef59a63cae617bcb6e7fa8b5a5bf574f074ab05fcfde9b47a81146908857bfb4e703e9e93f52b394e831e90ef2b8"
-    },
-    {
       "name": "Mouse Tweaks",
       "fileName": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "manifestPath": "mods/mouse-tweaks.pw.toml",
@@ -995,14 +843,6 @@
       "hash": "7291230b62104b73b04564d6d39ba18d11134a5713ee79242c7ae8885d07c4efb5f5d0ab75b8ff9aba3119ed8163d0c5488ad603a2db21b92dc35715b723ce5e"
     },
     {
-      "name": "Player Animation Library",
-      "fileName": "PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
-      "manifestPath": "mods/player-animation-library.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "82a71d9ff9b6281bdc2d3644846f646eebb44802960a5ffd1c1ada9bfe508408bf7c3e61a50285a3b40cb376c29c169c7f3044474573d50814b1669d6962d38d"
-    },
-    {
       "name": "playerAnimator",
       "fileName": "player-animation-lib-forge-2.0.4+1.21.1.jar",
       "manifestPath": "mods/playeranimator.pw.toml",
@@ -1017,14 +857,6 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "dce77fffebae80532fec39d35c9c8b5817ba756bb03569022cc0854a8a6cf1868690f91451b587bd60d813e8403b5de91adbc324796bc423ef28deecfb13c775"
-    },
-    {
-      "name": "Polytone",
-      "fileName": "polytone-1.21-5.3.8-neoforge.jar",
-      "manifestPath": "mods/polytone.pw.toml",
-      "side": "client",
-      "hashFormat": "sha512",
-      "hash": "35a74af530df7819c0cb6877b51e094bd1738732a36f5c32f5e515172753acc2c10d9107d67d712fd6b946960c931d727029e8a9c1dfa84c31930e026d96b4e2"
     },
     {
       "name": "Prickle",
@@ -1043,28 +875,12 @@
       "hash": "342be675356044e7328841eb13116e66e476a6176dea8c634d3ca096b98cf818b314d190e42f2be859c9c9d2c53087fd471b0052e50872c3fc3f5090c813f5f3"
     },
     {
-      "name": "Prometheus",
-      "fileName": "prometheus-neoforge-1.21.1-1.2.5.jar",
-      "manifestPath": "mods/prometheus.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "f8c24ec7b37d10c6fabc8549b91bdb4ebffce0492615d66d166c4120079a68555962d1f2ac3c1b6c6f9ca6e879d10ae769de491c0e3a4a53ed7710011ac94839"
-    },
-    {
       "name": "Puzzles Lib",
       "fileName": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
       "manifestPath": "mods/puzzles-lib.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
       "hash": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484"
-    },
-    {
-      "name": "[QAPI] | Quantified API",
-      "fileName": "quantified api-omni-2.2.4.jar",
-      "manifestPath": "mods/quantified-api.pw.toml",
-      "side": "both",
-      "hashFormat": "sha1",
-      "hash": "b0da726a7b5d6729102d26c219b2187945df0d4c"
     },
     {
       "name": "Quark",
@@ -1107,14 +923,6 @@
       "hash": "6c209e6b755ff26218efd55aedf2dea49183d29b"
     },
     {
-      "name": "Relics",
-      "fileName": "relics-1.21.1-0.12.13.jar",
-      "manifestPath": "mods/relics-mod.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "75437938dc126d8a1f197f163d7bd72115f601b205dedab70666c1ef04e7202ffa335fc5a61aff13fe9ab5db1c2159f3bddf748027f5f3183209888f2fdef360"
-    },
-    {
       "name": "Resourceful Config",
       "fileName": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
       "manifestPath": "mods/resourceful-config.pw.toml",
@@ -1137,22 +945,6 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "44c3379732b35048c9fecf9588eed56af16009e3fa1e9d51af1650c487b8e618f09299dba8354bd2b91a3506b516a1a59663254268934280c0693f93f5629686"
-    },
-    {
-      "name": "RPG Style More Weapons",
-      "fileName": "RPG_Style_More_Weapons_R_1.0.3_NeoForge_1.21.1.jar",
-      "manifestPath": "mods/rpg-style-more-weapons.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "f3e1abd80e43964d678f80858df92f60833066c1484bb3e8b2d0da8fab3371b85d88a4bcbc8df74b2c9dc23e7f0640886a6d4230139a6c55c7e69cf8b3172047"
-    },
-    {
-      "name": "Runes",
-      "fileName": "runes-neoforge-1.3.2+1.21.1.jar",
-      "manifestPath": "mods/runes.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "df0a53a540e886223004a42e9b3f40e331d0d004bd60ecd433ea058515092ad7dc81c31a876b441b6c2ca007d9dfbcb699810495e0608f6bbf29cec46b057339"
     },
     {
       "name": "Rustic Delight",
@@ -1185,14 +977,6 @@
       "side": "client",
       "hashFormat": "sha512",
       "hash": "d0824bac1900142ac9a53e68f7ec3b4c0d33d9366bbd3f1d0d93eed860e5eb6b5e6f5a215a69bfffa70bcb48573ff49b5a12bbaa96096ceac6636000d506027a"
-    },
-    {
-      "name": "ShatterLib | OctoLib",
-      "fileName": "OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
-      "manifestPath": "mods/shatterbyte-lib.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "f7b2b16890a5c4cc361f2b8352643d29a7608c57099136f27b3320bed0b90ec8013bc2a1ae20a165cf207f980b32557c7f770007fce44ea1cdae50b679478a8e"
     },
     {
       "name": "Simple Voice Chat",
@@ -1235,14 +1019,6 @@
       "hash": "b2415242a697a1473bec056088d7c1f7a0f789961003bbea14d11c7775dcad0b7bedc54482b17da9943a8209514e65a16f64d15e0ac6dfc0820f13d0cbeec15d"
     },
     {
-      "name": "Soul Fire'd",
-      "fileName": "soul-fire-d-neoforge-1.21-6.1.0.jar",
-      "manifestPath": "mods/soul-fire-d.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "19d07afc330a3a7b67bd17e5ca1ab6046679e14e7d7331bf4be74da6c25d541480c938d81b0b1af1e2c54d29306581d0031ef62225d6c55735723f8f3a8ce5b9"
-    },
-    {
       "name": "spark",
       "fileName": "spark-1.10.124-neoforge.jar",
       "manifestPath": "mods/spark.pw.toml",
@@ -1267,22 +1043,6 @@
       "hash": "070e37722ad664d6ccd76f200abf5e8c64d401af51aa79e2fae4e8a016fb3c4b655c2cc2c44ef11d83f618f59633c1988991f629746dc0e8d50486df9cb0985c"
     },
     {
-      "name": "Spell Engine",
-      "fileName": "spell_engine-neoforge-1.10.9+1.21.1.jar",
-      "manifestPath": "mods/spell-engine.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "5b8006be48584abe2354f94ebea066d8f128da052039adcf8bd51247c984462b7755d45dd5dc5e0360afe964973fccc2eb652025cb1e493d036792c05700aec2"
-    },
-    {
-      "name": "Spell Power Attributes",
-      "fileName": "spell_power-neoforge-1.6.0+1.21.1.jar",
-      "manifestPath": "mods/spell-power-attributes.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "b4f9ae2524783a2f1d4f16da73543f1073e17e7cb66a36235c4b54e74495d3b73892a342478cc760ec4c2bcf046578f3077af31013b48b04a9bde7facd48e281"
-    },
-    {
       "name": "Stellarity",
       "fileName": "Stellarity-3.1.0.jar",
       "manifestPath": "mods/stellarity.pw.toml",
@@ -1297,22 +1057,6 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "df97b8b5053a902264a236a71e7585b78d9d48a0bce585033aa8b169896d775f6fda462cfc77431af79cc596ab356eb9642e0c69a205a46b02d4d6f7ab3e74e9"
-    },
-    {
-      "name": "Structure Layout Optimizer",
-      "fileName": "structure_layout_optimizer-neoforge-1.0.13.jar",
-      "manifestPath": "mods/structure-layout-optimizer.pw.toml",
-      "side": "server",
-      "hashFormat": "sha512",
-      "hash": "61629e94f05bb9baadfd4ef480ec2158b0633a0c72c4e688660b40e549e1f7b3621058de0743f31f5014370158bc6ea223bdc5929a8183fbe041d50653211703"
-    },
-    {
-      "name": "Structure Pool API",
-      "fileName": "structure_pool_api-neoforge-1.2.1+1.21.1.jar",
-      "manifestPath": "mods/structure-pool-api.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "e5c433ce500f1f9350b41e804aca28d80a2fb4b72d01bb997aca59968c9e255eacfccd0fafd804e2c07ab5b4dba7448211fb827453467727de2b64bf2826ce6b"
     },
     {
       "name": "Supplementaries Squared",
@@ -1377,14 +1121,6 @@
       "side": "both",
       "hashFormat": "sha1",
       "hash": "8744886899bc245ae147a44baa2b183689cec7da"
-    },
-    {
-      "name": "Wizards (RPG Series)",
-      "fileName": "wizards-neoforge-3.1.3+1.21.1.jar",
-      "manifestPath": "mods/wizards-rpg-series.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "6e093d08930e7e6582bddfb54c5d3a662d1fd2701dd7ff2d84e77b17c3258b654847778a1c28713aa991dbae2a7caf5396760edcbc1bbefc9ae42e5c28dd36d4"
     },
     {
       "name": "William Wythers' Overhauled Overworld",
@@ -1489,14 +1225,6 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "9baa8a1f36a2a36efc3df58ab9347fd9f326b551ad78e3f600ed9d68862c619752ac0770804807efb15a46fcb4d9f6e2baf6a11f622d3ebb6c865662f6c7bcfd"
-    },
-    {
-      "name": "Yung Structures Addon for Loot Integrations",
-      "fileName": "lootintegrations_yungs-1.6.jar",
-      "manifestPath": "mods/yung-structures-addon-for-loot-integrations.pw.toml",
-      "side": "server",
-      "hashFormat": "sha1",
-      "hash": "a0a2a57cb89435048819be14666c2a9f8d956828"
     },
     {
       "name": "Yuushya Townscape",
