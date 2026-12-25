@@ -1,13 +1,17 @@
 hash-format = "sha256"
 
 [[files]]
+file = "drx-index.json"
+hash = "f4a8351648b206cd551cb4bf431def666724420e9aaae9891c76f2d340626c2b"
+
+[[files]]
 file = "mods/ace-s-spell-utils.pw.toml"
 hash = "74861362fa4cd4d10b2d9f07937526e00c8a2c978ef548f5a7037ba4715261f2"
 metafile = true
 
 [[files]]
 file = "mods/advanced-peripherals.pw.toml"
-hash = "95260471eefa73e63432e990724810d0f6e9fa5e5fca1cbc4dd8124263330c8a"
+hash = "b2890f92c87f48cb45a0d8053f69afdbee6ce828c07cd0d7d4c3fd7c201e3eb0"
 metafile = true
 
 [[files]]
@@ -757,12 +761,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "7abbd821576ea4f53d1eb07ecb3c75d8b28391b972981ba6e9c7967cb6d80f00"
+hash = "8062a4b543571ca0ea341ca25b8e65da3ee447a125316ba8398e9539d41f578e"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "cf7a1bb528489487000e6c4af0cbd53aceea6435dbdfae2bc6521f7832ba789a"
+hash = "c3f830995508e4d3c6603c8a2eebe65c1578f5fa8b70856f7b6f436a8b68bb3a"
 metafile = true
 
 [[files]]
@@ -787,7 +791,7 @@ metafile = true
 
 [[files]]
 file = "mods/spell-engine.pw.toml"
-hash = "a65e897094749b4d09013108abeef19a636a345cfcdd2918d11942bd8751cec5"
+hash = "7e383589313c596e8256e6e0a3f24c1751560ce86708c1fb3d45ac5860b8658a"
 metafile = true
 
 [[files]]
@@ -802,7 +806,7 @@ metafile = true
 
 [[files]]
 file = "mods/storage-drawers.pw.toml"
-hash = "9f0cd1d096b591cb49077fbe4f95a1e24a93354cd9b4d77e74c49af2d29381cf"
+hash = "1d277d4c4d8f3abc49176d3b029584b70d92dcb9b89cf2cf6094e674fe9885c8"
 metafile = true
 
 [[files]]
@@ -817,7 +821,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries-squared.pw.toml"
-hash = "ccb454443d90a9bbbd60cfb05cf5cc8bc7235b981c89e40dc7796a41277e56b1"
+hash = "46280c9487633e3bd1dd7bb24ccc4076058b2602d7dc2906f96509527346cf24"
 metafile = true
 
 [[files]]

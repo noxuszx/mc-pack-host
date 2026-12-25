@@ -23,8 +23,8 @@
       "fileName": "AdvancedPeripherals-1.21.1-0.7.62b.jar",
       "manifestPath": "mods/advanced-peripherals.pw.toml",
       "side": "both",
-      "hashFormat": "sha1",
-      "hash": "ca384e5439872d36b567b07e12d66a6b42e4894f"
+      "hashFormat": "sha512",
+      "hash": "9323762933ec9d61f229677401019fb1f4ddb5a8bdd15a69a1746c9a7186333aa29b2025abd381736bdf89505b449697bb96db69d8a50c39b430d6ef1efe689b"
     },
     {
       "name": "AllTheLeaks (Memory Leak Fix)",
@@ -1223,16 +1223,16 @@
       "fileName": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
       "manifestPath": "mods/sophisticated-backpacks.pw.toml",
       "side": "both",
-      "hashFormat": "sha1",
-      "hash": "f6ac97e9792aaa57c6988f12d45c8c06a44f7380"
+      "hashFormat": "sha512",
+      "hash": "827f9f09a645f21a12357729f43e1dd3629ab62c6413eac39bdea9f503a4fb1de4db9fc35dce64f74b0b6e5cdf2b7c8a5de46e66c30c75e35d3454947763a083"
     },
     {
       "name": "Sophisticated Core",
       "fileName": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
       "manifestPath": "mods/sophisticated-core.pw.toml",
       "side": "both",
-      "hashFormat": "sha1",
-      "hash": "6dafe753af446add8477b294f6ae47cfbb9a70d0"
+      "hashFormat": "sha512",
+      "hash": "b2415242a697a1473bec056088d7c1f7a0f789961003bbea14d11c7775dcad0b7bedc54482b17da9943a8209514e65a16f64d15e0ac6dfc0820f13d0cbeec15d"
     },
     {
       "name": "Soul Fire'd",
@@ -1271,8 +1271,8 @@
       "fileName": "spell_engine-neoforge-1.10.9+1.21.1.jar",
       "manifestPath": "mods/spell-engine.pw.toml",
       "side": "both",
-      "hashFormat": "sha1",
-      "hash": "ca6deb6ee834f53b05bc09822ad706199c810da6"
+      "hashFormat": "sha512",
+      "hash": "5b8006be48584abe2354f94ebea066d8f128da052039adcf8bd51247c984462b7755d45dd5dc5e0360afe964973fccc2eb652025cb1e493d036792c05700aec2"
     },
     {
       "name": "Spell Power Attributes",
@@ -1295,8 +1295,8 @@
       "fileName": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
       "manifestPath": "mods/storage-drawers.pw.toml",
       "side": "both",
-      "hashFormat": "sha1",
-      "hash": "5347db4d1150b132841bd124d1608f812bf8076f"
+      "hashFormat": "sha512",
+      "hash": "df97b8b5053a902264a236a71e7585b78d9d48a0bce585033aa8b169896d775f6fda462cfc77431af79cc596ab356eb9642e0c69a205a46b02d4d6f7ab3e74e9"
     },
     {
       "name": "Structure Layout Optimizer",
@@ -1319,8 +1319,8 @@
       "fileName": "suppsquared-neoforge-1.21-1.2.18.jar",
       "manifestPath": "mods/supplementaries-squared.pw.toml",
       "side": "both",
-      "hashFormat": "sha1",
-      "hash": "0b6845d2afd22f91275a69ad270a0f0ecbfaebe3"
+      "hashFormat": "sha512",
+      "hash": "e396e5b460fcbed33fb9ee53c6e58e47df7a98a93354c91d5a28d407d82eb835baeabbc92fe7cf41fcfe070fdd7f5b78b1e2ba302eb1cec149c7cc09f5bdbad9"
     },
     {
       "name": "Supplementaries",

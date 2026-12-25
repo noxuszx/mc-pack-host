@@ -3,11 +3,11 @@ filename = "AdvancedPeripherals-1.21.1-0.7.62b.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "ca384e5439872d36b567b07e12d66a6b42e4894f"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/SOw6jD6x/versions/G45Z1XQB/AdvancedPeripherals-1.21.1-0.7.62b.jar"
+hash-format = "sha512"
+hash = "9323762933ec9d61f229677401019fb1f4ddb5a8bdd15a69a1746c9a7186333aa29b2025abd381736bdf89505b449697bb96db69d8a50c39b430d6ef1efe689b"
 
 [update]
-[update.curseforge]
-file-id = 8228816
-project-id = 431725
+[update.modrinth]
+mod-id = "SOw6jD6x"
+version = "G45Z1XQB"

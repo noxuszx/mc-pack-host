@@ -11,6 +11,7 @@ import {
 } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { preferModrinth } from './prefer-modrinth.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const repoRoot = resolve(__dirname, '..');
@@ -477,6 +478,9 @@ async function main() {
       console.warn(`  - ${name}`);
     }
   }
+
+  // Prefer Modrinth over CurseForge whenever an exact same-version counterpart exists
+  await preferModrinth({ minecraftDir: outMinecraftDir, refresh: false });
 
   console.log('[export] Running packwiz refresh...');
   runPackwiz(['refresh'], outMinecraftDir);
