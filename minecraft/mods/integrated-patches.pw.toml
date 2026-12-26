@@ -1,0 +1,13 @@
+name = "Integrated Patches"
+filename = "integrated_patches v1.3.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Yysh5NsL/versions/vz1717Cz/integrated_patches%20v1.3.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "f3c37de8fe93abd6511349e90ec3065155a842c0d40abc79ab13f465eb99a7b4d388049b932c6cc99d70c4e523b740e04efe52a5133a7dd04e03bf2588108144"
+
+[update]
+[update.modrinth]
+mod-id = "Yysh5NsL"
+version = "vz1717Cz"

@@ -1,0 +1,13 @@
+name = "Integrated Seven Seas"
+filename = "ISS_v1.2.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Xmx7meIV/versions/lnoeeUSM/ISS_v1.2.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "1cafd2ebb554aac7c43ff41644ec860887350f3a9f45a5cca4c0fd1b52956c6c5c62cef09c7d46b5181e0979e5375b994712daaefa6ed48663b3206469139e75"
+
+[update]
+[update.modrinth]
+mod-id = "Xmx7meIV"
+version = "lnoeeUSM"

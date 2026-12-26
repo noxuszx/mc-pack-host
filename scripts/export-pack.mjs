@@ -25,6 +25,9 @@ const LOADER_MAP = {
   'org.quiltmc.quilt-loader': 'quilt',
 };
 
+// Local dev-only mods that should never be hosted for players
+const EXCLUDED_JARS = [/^probejs-/i];
+
 const MODRINTH_API = 'https://api.modrinth.com/v2';
 const USER_AGENT = 'mc-pack-host/1.0 (https://github.com/noxuszx/mc-pack-host)';
 
@@ -363,6 +366,7 @@ async function main() {
 
   const jars = readdirSync(srcModsDir)
     .filter((f) => f.toLowerCase().endsWith('.jar'))
+    .filter((f) => !EXCLUDED_JARS.some((pattern) => pattern.test(f)))
     .sort((a, b) => a.localeCompare(b));
 
   console.log(`[export] Pack: ${packName} (${versions.minecraft} / ${versions.loaderName} ${versions.loaderVersion})`);

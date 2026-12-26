@@ -51,12 +51,28 @@
       "hash": "40f4b5e067bc3c5e9b0bcf74b7467a49c536c625ced1acf1ee1e7fa7cac9683aebb71a23c032658892ec848a3fa61d5b1c394b9ac0806147f34f532683d77ba6"
     },
     {
+      "name": "Amendments",
+      "fileName": "amendments-1.21-2.3.7-neoforge.jar",
+      "manifestPath": "mods/amendments.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "a000319a263b643023a72328f1beed1907e46bae3c0472e9b073b383b03f8c839d23e7540db65ef89a11190c72f81ace5ebc207734569e862b92332dc02e8913"
+    },
+    {
       "name": "Architectury API",
       "fileName": "architectury-13.0.12-neoforge.jar",
       "manifestPath": "mods/architectury-api.pw.toml",
       "side": "both",
       "hashFormat": "sha512",
       "hash": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f"
+    },
+    {
+      "name": "Artifacts",
+      "fileName": "artifacts-neoforge-13.2.5.jar",
+      "manifestPath": "mods/artifacts.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "9079bc8a22c237881b22b38027bbab2a8a2e685a1f49c1e1e0e5796f3e0a5509a130d73753c7b2980f12e4f00845f8e8c967ee969f1eadcd52139c2780afe09d"
     },
     {
       "name": "AsyncParticles",
@@ -153,6 +169,14 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "78d4577a8e8fbb241216968475dd73f5b9e5efeb7da802b18a4e6c290e49af6cb4a5676e9855d0d8ff3613f967812e4bd363bbb9196c17c954d19454f84b2214"
+    },
+    {
+      "name": "BountifulBaubles:Reforked",
+      "fileName": "bountifulbaubles-1.2.7.jar",
+      "manifestPath": "mods/bountifulbaubles-reforked.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "a4db62021bce88e018340e1a112fbbf9cdc540727748dc994a5a387ae87357a1abc4e9ad7271dd7343ba1b5aabbbc8cbead5b3be8723c845a4c78d713ca4343a"
     },
     {
       "name": "Butchery",
@@ -387,14 +411,6 @@
       "hash": "c378f7ae17e1b4a95cc597d365ad3aafac01836042bb70738486f94c82eec347ae44d54182cdd69fb495dd65891fa4b1a7a555e2fb637bdf6fc830e3f9b9d7ee"
     },
     {
-      "name": "Enhanced Block Entities Reloaded",
-      "fileName": "enhancedblockentities-0.13.3+1.21-neoforge.jar",
-      "manifestPath": "mods/enhanced-block-entities-reloaded.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "6d8cb5ffe4c4b2bfd1c309ad3263e36a68c53ac3273b0a5ecd75085cf33fed1358ec98291c1274f7f16fe605644e4da9929c164e9b53f34aa2e07cdefc9075e9"
-    },
-    {
       "name": "EntityCulling",
       "fileName": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
       "manifestPath": "mods/entityculling.pw.toml",
@@ -553,6 +569,38 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "12592aa6048ca00dad61fe5869e6c1ca8e73df90cc4682f9dadf73b63bdda12c1d4fb804065f5af952b0457c95b755fdd8963f20c0e489f835b7076f07cc50d4"
+    },
+    {
+      "name": "Integrated Dungeons Arise",
+      "fileName": "IDA_v2.1.3-1.21.1.jar",
+      "manifestPath": "mods/integrated-dungeons-arise.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "d6b5923deaeeb5641e7422a87c2337d9f25ba131f6d5bc912093ac08ca5b62524e82d05345c8bd6a3046323077e38794d0e93138432bc4b25f4c4f453fbb2cf2"
+    },
+    {
+      "name": "Integrated Patches",
+      "fileName": "integrated_patches v1.3.0-1.21.1.jar",
+      "manifestPath": "mods/integrated-patches.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "f3c37de8fe93abd6511349e90ec3065155a842c0d40abc79ab13f465eb99a7b4d388049b932c6cc99d70c4e523b740e04efe52a5133a7dd04e03bf2588108144"
+    },
+    {
+      "name": "Integrated Seven Seas",
+      "fileName": "ISS_v1.2.0-1.21.1.jar",
+      "manifestPath": "mods/integrated-seven-seas.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "1cafd2ebb554aac7c43ff41644ec860887350f3a9f45a5cca4c0fd1b52956c6c5c62cef09c7d46b5181e0979e5375b994712daaefa6ed48663b3206469139e75"
+    },
+    {
+      "name": "Integrated Villages",
+      "fileName": "integrated_villages-1.4.0+1.21.1-neoforge.jar",
+      "manifestPath": "mods/integrated-villages.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "f58e5b86b12503b29aa24e2b75ba24fa00343ecbba116b9e2b19137b16d44969f9602c8ae97c3dc728c1b3fbd612f2db35d127fed7bd462f0c422385ca2fa50a"
     },
     {
       "name": "Iris Shaders",
@@ -867,14 +915,6 @@
       "hash": "154d42795ccf1f3e07714775cdb82fd5db17574319286ced13d86b0456b64e4cf5bb89ffbcbfcefce67b73ed0b83e4e2944e493d79d9a385ff9de23006ee7bf5"
     },
     {
-      "name": "ProbeJS",
-      "fileName": "ProbeJS-8.0.3.jar",
-      "manifestPath": "mods/probejs.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "342be675356044e7328841eb13116e66e476a6176dea8c634d3ca096b98cf818b314d190e42f2be859c9c9d2c53087fd471b0052e50872c3fc3f5090c813f5f3"
-    },
-    {
       "name": "Puzzles Lib",
       "fileName": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
       "manifestPath": "mods/puzzles-lib.pw.toml",
@@ -1083,6 +1123,14 @@
       "hash": "9cfd4154928433e2f1f6cfc3deb48c284debb580"
     },
     {
+      "name": "Trinkets and Baubles Reforked",
+      "fileName": "trinketsandbaubles-1.2.3.jar",
+      "manifestPath": "mods/trinkets-and-baubles-reforked.pw.toml",
+      "side": "both",
+      "hashFormat": "sha512",
+      "hash": "03da3894be2997c5578c11061e65d7d32b890f8e0d23154fd10f1a55bf0fbdb2d41ef6214344806666d7547080df786391b79f7e825c38773bdfa51ec75df802"
+    },
+    {
       "name": "Twilight Spellbooks: Iron's Spells 'n Spellbooks Addon",
       "fileName": "twilight_spellbooks-1.2.0.jar",
       "manifestPath": "mods/twilight-spellbooks-irons-spells-n-spellbooks.pw.toml",
@@ -1105,14 +1153,6 @@
       "side": "both",
       "hashFormat": "sha512",
       "hash": "470a7141d90b55fe0cb615ecec2f8d39b503cbd8a9203f6f9e906dca3ffdc1fbf98a0662440658af012829a4dcf36f0b412c102e3bddcd61366a2ed8efcd78f0"
-    },
-    {
-      "name": "When Dungeons Arise",
-      "fileName": "DungeonsArise-1.21.1-2.1.68-release.jar",
-      "manifestPath": "mods/when-dungeons-arise.pw.toml",
-      "side": "both",
-      "hashFormat": "sha512",
-      "hash": "cf87e06c8a49c9147fac2cf4d218d0e0eb56bb75819ab85f84ed7ae775bb3e259e2ebd5c423696d4d9026f6a69698babf5e7c82c74e480fbbf107359ef30a97e"
     },
     {
       "name": "Wind's Spellbooks : Iron's Spells 'n Spellbooks Addon",

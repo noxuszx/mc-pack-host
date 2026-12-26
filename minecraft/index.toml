@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "drx-index.json"
-hash = "0d98243e44c874053c7f8b18c10749c52c806b9abbcd04512933598f687ab726"
+hash = "f8435da0f0d7eaef65fc1acdf929655aa0e00e768570992fe23d2a9ed7df0bf7"
 
 [[files]]
 file = "mods/ace-s-spell-utils.pw.toml"
@@ -30,8 +30,18 @@ hash = "b159116b52fcdcbf28f805f7200e7dab8a66e6e9c8f87c0d0f1cc7cb693aed34"
 metafile = true
 
 [[files]]
+file = "mods/amendments.pw.toml"
+hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
 metafile = true
 
 [[files]]
@@ -92,6 +102,11 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
+file = "mods/bountifulbaubles-reforked.pw.toml"
+hash = "48ada7eb010bc4db2060d11dd27eda70227a038a21f70ce984755421ce6323bc"
 metafile = true
 
 [[files]]
@@ -240,11 +255,6 @@ hash = "43e084efa5f7f4d41eb1c27c998029cf79d403549c8721e7621f650558f94c6e"
 metafile = true
 
 [[files]]
-file = "mods/enhanced-block-entities-reloaded.pw.toml"
-hash = "5542938c758bab09ae76d7d605af578a0303188fae7ba77386e17d8a1b3a02ca"
-metafile = true
-
-[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "5137050db6dd1265e0a27cd7a602fecbb2d87f4189a405a0e0c03a9435054eca"
 metafile = true
@@ -342,6 +352,26 @@ metafile = true
 [[files]]
 file = "mods/integrated-api.pw.toml"
 hash = "7e1463746a1d3e03699c4cbe7c772340fdc7e612acb2803aef000bdefb90fece"
+metafile = true
+
+[[files]]
+file = "mods/integrated-dungeons-arise.pw.toml"
+hash = "854bd2376599b5170b30b648c18ef6b102ec64f77b4132226d89c210ea774913"
+metafile = true
+
+[[files]]
+file = "mods/integrated-patches.pw.toml"
+hash = "3b14fcdaefd9654d60e9a16ae9f9b06e3f9cc5e4c05c9785901d10c1db64407c"
+metafile = true
+
+[[files]]
+file = "mods/integrated-seven-seas.pw.toml"
+hash = "1ecf9b5382b47df90614490df9b4caacc98b34f7a1508766b680eed48308ad11"
+metafile = true
+
+[[files]]
+file = "mods/integrated-villages.pw.toml"
+hash = "db54cb927f9cd27005bd0eff8ca9567153982fd3953da4e33a1b0c89bfb421f2"
 metafile = true
 
 [[files]]
@@ -540,11 +570,6 @@ hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
 metafile = true
 
 [[files]]
-file = "mods/probejs.pw.toml"
-hash = "4bbc56f6983715ff095638eafab7ca8fee16f602656058b8456e3e8e7f2df918"
-metafile = true
-
-[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
@@ -675,6 +700,11 @@ hash = "9088f93a00bc3242f0239a7115bdcbc4480e19c6120f5396fb3af27d77abda3e"
 metafile = true
 
 [[files]]
+file = "mods/trinkets-and-baubles-reforked.pw.toml"
+hash = "c530cb40d3b01fe0a41ca9c69c9e2ab85f05dca43190b3c5256d98d221324ac0"
+metafile = true
+
+[[files]]
 file = "mods/twilight-spellbooks-irons-spells-n-spellbooks.pw.toml"
 hash = "3ad0a5623baecf06df73bb9566662c1fb7eb674c242ffa3e516fa21bb54b088c"
 metafile = true
@@ -687,11 +717,6 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
-metafile = true
-
-[[files]]
-file = "mods/when-dungeons-arise.pw.toml"
-hash = "485906ff55a5d6ad06070abb80663d6adadc3e4b32f8b52240d8596e7aaef9fa"
 metafile = true
 
 [[files]]

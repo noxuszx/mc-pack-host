@@ -1,0 +1,13 @@
+name = "BountifulBaubles:Reforked"
+filename = "bountifulbaubles-1.2.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BtTpbdm3/versions/mrKb1jK4/bountifulbaubles-1.2.7.jar"
+hash-format = "sha512"
+hash = "a4db62021bce88e018340e1a112fbbf9cdc540727748dc994a5a387ae87357a1abc4e9ad7271dd7343ba1b5aabbbc8cbead5b3be8723c845a4c78d713ca4343a"
+
+[update]
+[update.modrinth]
+mod-id = "BtTpbdm3"
+version = "mrKb1jK4"
